@@ -133,13 +133,18 @@ export function generateStaticParams() {
   return Object.keys(posts).map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const post = posts[params.slug as Slug];
+type BlogPostProps = {
+  params: Promise<{ slug: string }>;
+};
+
+export async function generateMetadata({ params }: BlogPostProps): Promise<Metadata> {
+  const { slug } = await params;
+  const post = posts[slug as Slug];
   if (!post) {
     return {};
   }
 
-  const path = `/blog/${params.slug}`;
+  const path = `/blog/${slug}`;
 
   return {
     title: post.metaTitle,
@@ -158,20 +163,21 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   };
 }
 
-export default function BlogPost({ params }: { params: { slug: string } }) {
-  const post = posts[params.slug as Slug];
+export default async function BlogPost({ params }: BlogPostProps) {
+  const { slug } = await params;
+  const post = posts[slug as Slug];
   if (!post) {
     notFound();
   }
 
-  const relatedPosts = blogLinks.filter((link) => link.href !== `/blog/${params.slug}`);
+  const relatedPosts = blogLinks.filter((link) => link.href !== `/blog/${slug}`);
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "ホーム", item: siteUrl },
       { "@type": "ListItem", position: 2, name: "増毛エクステ関連記事", item: `${siteUrl}/blog` },
-      { "@type": "ListItem", position: 3, name: post.title, item: `${siteUrl}/blog/${params.slug}` }
+      { "@type": "ListItem", position: 3, name: post.title, item: `${siteUrl}/blog/${slug}` }
     ]
   };
 
@@ -181,7 +187,7 @@ export default function BlogPost({ params }: { params: { slug: string } }) {
     headline: post.title,
     description: post.description,
     inLanguage: "ja-JP",
-    mainEntityOfPage: `${siteUrl}/blog/${params.slug}`,
+    mainEntityOfPage: `${siteUrl}/blog/${slug}`,
     publisher: {
       "@type": "Organization",
       name: "増毛エクステサロンsmily",
