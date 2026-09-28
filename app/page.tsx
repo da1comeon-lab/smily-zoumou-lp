@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { CTAButtons } from "@/components/CTAButtons";
 import { SectionHeading } from "@/components/SectionHeading";
 import {
@@ -29,7 +30,7 @@ const localBusinessJsonLd = {
   alternateName: "ゾウモウエクステサロン スマイリー",
   url: siteUrl,
   sameAs: [bookingUrl],
-  image: `${siteUrl}/smily-main-hero.webp`,
+  image: `${siteUrl}/smily-main-hero-v2.png`,
   hasMap: googleMapEmbedUrl,
   description:
     "大阪市旭区・関目高殿駅徒歩1分の増毛・増毛エクステ専門サロン。分け目・つむじ・前髪・トップの自然なボリューム感をご提案します。",
@@ -53,7 +54,7 @@ const localBusinessJsonLd = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.93",
-    reviewCount: "36"
+    reviewCount: "35"
   },
   paymentAccepted:
     "Visa, Mastercard, JCB, American Express, Diners Club, Discover, 交通系電子マネー, iD, QUICPay, PayPay, 現金",
@@ -162,11 +163,13 @@ export default function Home() {
             大阪で自然な増毛エクステならsmily
           </p>
           <div className="relative -mx-4 overflow-hidden rounded-none bg-linen shadow-soft sm:mx-0 sm:rounded-[1.5rem] md:rounded-[2rem]">
-            <img
-              src="/smily-main-hero.webp"
+            <Image
+              src="/smily-main-hero-v2.png"
               alt="分け目・つむじ・前髪に自然なボリュームを。大阪・関目高殿駅すぐの増毛エクステ専門プライベートサロン。"
-              loading="eager"
-              fetchPriority="high"
+              width={1536}
+              height={1024}
+              priority
+              sizes="(max-width: 1200px) 100vw, 1152px"
               className="block h-auto w-full"
             />
             <a
@@ -190,6 +193,13 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="mt-3 text-right text-xs leading-5 text-cocoa/75">
+            口コミ評価：
+            <a href={bookingUrl} className="underline underline-offset-4">
+              Hot Pepper Beauty
+            </a>
+            （2026年9月28日確認）
+          </p>
         </div>
       </section>
 
@@ -226,16 +236,23 @@ export default function Home() {
 
       <section className="section-pad bg-white/70">
         <SectionHeading
-          eyebrow="SEO Guide"
+          eyebrow="初めての方へ"
           title="増毛エクステの詳しい解説"
           lead="仕組み、本数、リペアなど、来店前に確認したい内容は独立した記事でも読めます。"
         />
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2">
           {seoContentBlocks.map((block) => (
-            <article key={block.title} className="rounded-2xl border border-almond bg-white p-6 shadow-sm">
+            <a
+              key={block.title}
+              href={block.href}
+              className="group rounded-2xl border border-almond bg-white p-6 shadow-sm transition hover:border-cocoa/35 hover:shadow-soft focus:outline-none focus:ring-4 focus:ring-blush/30"
+            >
               <h3 className="text-lg font-bold text-walnut">{block.title}</h3>
               <p className="mt-3 text-sm leading-7 text-cocoa">{block.text}</p>
-            </article>
+              <span className="mt-4 inline-flex text-sm font-bold text-sage underline underline-offset-4">
+                詳しく読む
+              </span>
+            </a>
           ))}
         </div>
         <div className="mx-auto mt-7 max-w-md">
@@ -407,7 +424,7 @@ export default function Home() {
           <div>
             <SectionHeading
               eyebrow="Staff"
-              title="増毛エクステ担当スタッフ紹介"
+              title="オーナー・増毛スタイリスト紹介"
               lead="増毛エクステが初めての方にも安心してご相談いただけるよう、カウンセリングから仕上がり確認までマンツーマンで対応します。分け目・つむじ・前髪など、気になる部分に合わせて自然な仕上がりをご提案します。"
             />
             <div className="grid gap-3 sm:grid-cols-2">

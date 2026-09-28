@@ -30,7 +30,7 @@ const posts = {
         heading: "初回料金と所要時間",
         body: [
           "掲載中の女性向け平日メニューは、400本60分8,000円、800本120分13,000円です。来店後に本数を決めたい方向けの初回相談もあります。",
-          "メニューの適用条件と空き状況は予約画面で確認してください。男性の相談や予約方法は、来店前にLINEでお問い合わせください。"
+          "初回相談は新規・平日限定です。400本・800本の初回施術メニューは新規・女性限定・平日限定です。適用条件と空き状況は予約画面で確認してください。"
         ]
       },
       {
@@ -108,7 +108,7 @@ const posts = {
       {
         heading: "相談だけで予約できますか？",
         body: [
-          "女性向けの初回相談メニューを掲載しています。平日限定などの適用条件と空き枠は予約画面でご確認ください。男性の相談・施術可否と予約方法は店舗へ事前確認してください。"
+          "初回相談は新規・平日限定です。400本・800本の初回施術メニューは新規・女性限定・平日限定です。適用条件と空き枠は予約画面でご確認ください。"
         ]
       },
       {
@@ -207,9 +207,10 @@ export default async function BlogPost({ params }: BlogPostProps) {
       />
 
       <article className="mx-auto max-w-3xl rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft md:p-10">
-        <a href="/blog" className="text-sm font-bold text-sage underline underline-offset-4">
-          記事一覧へ戻る
-        </a>
+        <nav className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-sage" aria-label="ページ移動">
+          <a href="/" className="underline underline-offset-4">smilyトップへ戻る</a>
+          <a href="/blog" className="underline underline-offset-4">記事一覧へ戻る</a>
+        </nav>
         <h1 className="mt-6 text-3xl font-bold leading-tight md:text-4xl">{post.title}</h1>
         <p className="mt-5 text-base leading-8 text-cocoa">{post.intro}</p>
 

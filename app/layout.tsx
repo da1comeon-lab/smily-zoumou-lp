@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     locale: "ja_JP",
     images: [
       {
-        url: "/smily-main-hero.webp",
+        url: "/smily-main-hero-v2.png",
         width: 1536,
         height: 1024,
         alt: "大阪の増毛エクステ専門店smily"
