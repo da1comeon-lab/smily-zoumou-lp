@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
 
-const siteTitle = "大阪の増毛・増毛エクステ専門店｜女性・男性相談可｜smily";
+const siteTitle = "大阪・関目高殿の増毛エクステ｜分け目・つむじのボリューム相談｜smily";
 const siteDescription =
-  "大阪で自然な増毛エクステならsmily。女性・男性どちらも相談可。つむじ・前髪・分け目のお悩みを自然にカバー。初めての方も安心のカウンセリング。";
+  "大阪市旭区、関目高殿駅徒歩1分の増毛エクステ専門サロンsmily。分け目・つむじ・前髪の気になる部分に必要な本数をご提案。初回400本8,000円から。完全予約制、1席のプライベート空間。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

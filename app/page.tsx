@@ -211,8 +211,8 @@ export default function Home() {
       <section className="section-pad bg-cream/70">
         <SectionHeading
           eyebrow="Search Needs"
-          title="大阪で増毛エクステが気になる方へ"
-          lead="「増毛エクステ」という言葉を知らない方でも大丈夫です。分け目・つむじ・前髪・トップの見え方や、地肌の透け感が気になる方に向けた美容メニューです。"
+          title="大阪で増毛エクステを探している方へ"
+          lead="分け目やつむじが気になるけれど、ウィッグを使うほどではない。そんな方が予約前に知りたいポイントをまとめました。"
         />
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2">
           {searchNeeds.map((item) => (
@@ -227,8 +227,8 @@ export default function Home() {
       <section className="section-pad bg-white/70">
         <SectionHeading
           eyebrow="SEO Guide"
-          title="増毛エクステ相談ガイド"
-          lead="大阪で増毛や増毛エクステを検討している方に向けて、初めてでも分かりやすい基礎情報をまとめました。"
+          title="増毛エクステの詳しい解説"
+          lead="仕組み、本数、リペアなど、来店前に確認したい内容は独立した記事でも読めます。"
         />
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2">
           {seoContentBlocks.map((block) => (
@@ -356,14 +356,14 @@ export default function Home() {
 
       <section className="section-pad bg-linen/50">
         <SectionHeading
-          eyebrow="Reviews"
-          title="増毛エクステを受けたお客様の声"
-          lead="初めての方や、他店からの乗り換えを検討している方にも相談しやすいように、丁寧なカウンセリングを大切にしています。"
+          eyebrow="Consultation"
+          title="増毛エクステでよくあるご相談"
+          lead="実際の口コミや写真の掲載内容は、許諾と出典を確認できるものから順次更新します。ここでは来店前によくある相談内容をまとめています。"
         />
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-3">
           {reviews.map((review) => (
             <article key={review.text} className="rounded-2xl border border-almond bg-white p-6 shadow-sm">
-              <p className="text-sm font-bold tracking-[0.18em] text-blush">★★★★★</p>
+              <p className="text-sm font-bold tracking-[0.18em] text-blush">相談内容</p>
               <p className="mt-4 text-sm leading-7 text-cocoa">{review.text}</p>
               <p className="mt-5 text-sm font-bold text-walnut">{review.person}</p>
             </article>

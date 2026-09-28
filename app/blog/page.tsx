@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import { blogLinks } from "@/lib/site-data";
 
 export const metadata: Metadata = {
-  title: "大阪の増毛エクステ関連記事｜smily",
+  title: "増毛エクステ関連記事｜大阪・関目高殿のsmily",
   description:
-    "大阪で増毛エクステを検討している方へ。増毛エクステとは、リペア、よくある質問を分かりやすくまとめました。"
+    "大阪で増毛エクステを検討している方へ。仕組み、ウィッグとの違い、リペア、本数、シャンプーなど相談前に知りたい内容をまとめました。",
+  alternates: {
+    canonical: "/blog"
+  }
 };
 
 export default function BlogIndex() {
@@ -15,10 +18,10 @@ export default function BlogIndex() {
           smilyトップへ戻る
         </a>
         <h1 className="mt-6 text-3xl font-bold leading-tight md:text-4xl">
-          大阪の増毛エクステ関連記事
+          増毛エクステ関連記事
         </h1>
         <p className="mt-4 max-w-3xl text-sm leading-7 text-cocoa md:text-base">
-          大阪で増毛エクステを検討している方に向けて、初めての相談前に知っておきたい内容をまとめています。
+          大阪で増毛エクステを検討している方に向けて、初めての相談前に知っておきたい仕組み・本数・リペアの内容をまとめています。
         </p>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {blogLinks.map((post) => (
