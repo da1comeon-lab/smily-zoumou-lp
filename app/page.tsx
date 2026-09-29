@@ -238,7 +238,7 @@ export default function Home() {
         <SectionHeading
           eyebrow="初めての方へ"
           title="増毛エクステの詳しい解説"
-          lead="仕組み、本数、リペアなど、来店前に確認したい内容は独立した記事でも読めます。"
+          lead="仕組みや本数、リペアについて、もう少し詳しく知りたい方はこちらからご覧ください。"
         />
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-2">
           {seoContentBlocks.map((block) => (
@@ -301,7 +301,7 @@ export default function Home() {
           <SectionHeading
           eyebrow="Before / After"
           title="増毛エクステ施術例"
-          lead="前髪・分け目・つむじの仕上がりイメージを掲載しています。"
+          lead="前髪・分け目・つむじの見え方を、部位ごとにご覧いただけます。"
         />
         <div className="-mx-4 grid gap-5 sm:mx-auto sm:max-w-6xl lg:grid-cols-3">
           {beforeAfterItems.map((item) => (
@@ -345,7 +345,7 @@ export default function Home() {
         <SectionHeading
           eyebrow="Price"
           title="増毛エクステ料金表"
-          lead="400本8,000円から。初回・他店乗り換え・再来リペアに分けて、分かりやすく掲載しています。"
+          lead="初回は400本8,000円から。初回・他店乗り換え・リペアの料金をご案内します。"
         />
         <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-3">
           {menuGroups.map((group) => (
@@ -375,7 +375,7 @@ export default function Home() {
         <SectionHeading
           eyebrow="Consultation"
           title="増毛エクステでよくあるご相談"
-          lead="実際の口コミや写真の掲載内容は、許諾と出典を確認できるものから順次更新します。ここでは来店前によくある相談内容をまとめています。"
+          lead="本数や仕上がり、他店からの乗り換えなど、初めての方からよくいただくご相談です。"
         />
         <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-3">
           {reviews.map((review) => (
