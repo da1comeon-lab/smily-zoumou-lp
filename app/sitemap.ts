@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   const paths = [
     { path: "", priority: 1 },
+    { path: "/norikae", priority: 0.85 },
     { path: "/blog", priority: 0.7 },
     { path: "/blog/about-zoumou-extension", priority: 0.75 },
     { path: "/blog/repair", priority: 0.7 },

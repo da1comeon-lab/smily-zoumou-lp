@@ -6,6 +6,7 @@ import {
   bookingUrl,
   blogLinks,
   concerns,
+  dormantPoints,
   faqs,
   lineUrl,
   menuGroups,
@@ -51,11 +52,6 @@ const localBusinessJsonLd = {
     }
   ],
   priceRange: "¥0-¥17,000",
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.93",
-    reviewCount: "35"
-  },
   paymentAccepted:
     "Visa, Mastercard, JCB, American Express, Diners Club, Discover, 交通系電子マネー, iD, QUICPay, PayPay, 現金",
   areaServed: ["大阪市", "大阪市旭区", "関目高殿", "関目成育", "関目", "城東区", "都島区", "守口市", "東大阪市", "門真市", "寝屋川市"],
@@ -368,6 +364,35 @@ export default function Home() {
               </div>
             </section>
           ))}
+        </div>
+        <p className="mx-auto mt-7 max-w-3xl text-center text-sm leading-7 text-cocoa">
+          他店からの乗り換えについては、価格比較や年間の目安、乗り換えの流れを専用ページにまとめています。
+          <a href="/norikae" className="ml-2 font-bold text-sage underline underline-offset-4">
+            他店からの乗り換え専用ページはこちら
+          </a>
+        </p>
+      </section>
+
+      <section className="section-pad bg-cream/70">
+        <SectionHeading
+          eyebrow="Welcome Back"
+          title="お久しぶりの方へ"
+          lead="以前通っていただいた方も、間が空いてしまって大丈夫です。"
+        />
+        <div className="mx-auto max-w-3xl rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft md:p-8">
+          <ul className="space-y-3">
+            {dormantPoints.map((point) => (
+              <li key={point} className="rounded-2xl bg-cream px-5 py-4 text-sm font-bold leading-6 text-cocoa">
+                {point}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-5 text-sm leading-7 text-cocoa">
+            ご予約はHPBから。HPBで×の日も、LINEで調整できる場合があります。
+          </p>
+          <div className="mt-6">
+            <CTAButtons stacked />
+          </div>
         </div>
       </section>
 
