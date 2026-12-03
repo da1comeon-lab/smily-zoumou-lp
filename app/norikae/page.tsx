@@ -79,13 +79,13 @@ function LineFirstCtas() {
     <div className="grid gap-3 sm:grid-cols-2">
       <a
         href={lineUrl}
-        className="inline-flex min-h-14 items-center justify-center rounded-full bg-walnut px-6 py-3 text-sm font-bold text-white shadow-soft transition hover:bg-cocoa focus:outline-none focus:ring-4 focus:ring-blush/30"
+        className="inline-flex min-h-14 items-center justify-center rounded-full bg-line px-6 py-3 text-sm font-bold text-white shadow-soft transition hover:opacity-90 focus:outline-none focus:ring-4 focus:ring-line/30"
       >
         LINEで無料相談する
       </a>
       <a
         href={bookingUrl}
-        className="inline-flex min-h-14 items-center justify-center rounded-full border border-cocoa/25 bg-white px-6 py-3 text-sm font-bold text-cocoa shadow-sm transition hover:border-cocoa/45 hover:bg-linen focus:outline-none focus:ring-4 focus:ring-blush/25"
+        className="inline-flex min-h-14 items-center justify-center rounded-full bg-walnut px-6 py-3 text-sm font-bold text-white shadow-soft transition hover:opacity-90 focus:outline-none focus:ring-4 focus:ring-sage/30"
       >
         HPBで乗り換えクーポンを見る
       </a>
@@ -107,7 +107,7 @@ export default function NorikaePage() {
 
       <section className="relative overflow-hidden px-4 pb-16 pt-5 md:px-6 md:pb-24">
         <div className="mx-auto flex max-w-6xl items-center justify-between py-3">
-          <a href="/" className="text-sm font-bold text-walnut md:text-base">
+          <a href="/" className="font-serif text-base font-semibold tracking-wide text-walnut md:text-lg">
             増毛エクステサロンsmily
           </a>
           <a
@@ -211,9 +211,9 @@ export default function NorikaePage() {
           </table>
         </div>
         <div className="mx-auto mt-4 max-w-6xl space-y-2 text-xs leading-6 text-cocoa/75">
-          <p>※2026年12月3日時点の各店公式サイト・料金比較サイトの公開情報です。キャンペーンや改定で変わる場合があります。</p>
+          <p>※他店の価格帯は、各社公式サイト等の公開情報を2026年12月3日に確認した目安です。キャンペーンや改定で変わる場合があります。</p>
           <p>※「1本」の数え方・結び方は店によって異なります。当店は自毛1本に対して複数本を結ぶ方式で、400本は自毛約67本分が目安です。単価は比較のための目安としてご覧ください。</p>
-          <p>※大手2社は本契約価格が公式に全面公開されておらず、比較メディアの掲載単価を引用しています。正確な金額は各社のカウンセリングでご確認ください。</p>
+          <p>※大手は契約価格が公式に全面公開されていない場合が多く、単価は比較メディア等の掲載値をもとにしたレンジです。正確な金額は各社のカウンセリングでご確認ください。</p>
         </div>
       </section>
 
@@ -242,7 +242,7 @@ export default function NorikaePage() {
         </div>
         <div className="mx-auto mt-6 max-w-4xl space-y-3 text-sm leading-7 text-cocoa">
           <p>
-            増毛1,000本維持の年間目安として、メディアでは年間15万〜24万円という数字が紹介されています（出典：lapi-lapi、2026年12月3日確認）。今通っているお店で、去年1年間に合計いくら払ったか思い出してみてください。その金額と比べて、無理のない方を選んでください。
+            増毛1,000本維持の年間目安として、メディアでは年間15万〜24万円という数字が紹介されています（各メディア等の公開情報を2026年12月3日に確認）。今通っているお店で、去年1年間に合計いくら払ったか思い出してみてください。その金額と比べて、無理のない方を選んでください。
           </p>
           <p className="text-xs leading-6 text-cocoa/75">
             ※試算はモデルケースです。リペアの頻度（当店推奨は1〜2か月に1回）、追加する本数、髪の状態で実際の金額は変わります。正確な年間目安は、LINE相談で今の状態を見てからお伝えします。

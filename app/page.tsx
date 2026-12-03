@@ -129,73 +129,75 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <section className="relative overflow-hidden px-4 pb-16 pt-5 md:px-6 md:pb-24">
-        <div className="mx-auto flex max-w-6xl items-center justify-between py-3">
-          <a href="#" className="text-sm font-bold text-walnut md:text-base">
-            増毛エクステサロンsmily
+      <header className="sticky top-0 z-40 border-b border-almond/60 bg-cream/90 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6">
+          <a href="#" className="font-serif text-base font-semibold tracking-wide text-walnut md:text-lg">
+            増毛エクステサロン<span className="ml-1 text-sage">smily</span>
           </a>
+          <nav className="hidden items-center gap-7 text-sm font-medium text-cocoa lg:flex" aria-label="主要メニュー">
+            <a href="#price" className="transition hover:text-walnut">料金</a>
+            <a href="/norikae" className="transition hover:text-walnut">他店からの乗り換え</a>
+            <a href="/blog" className="transition hover:text-walnut">記事</a>
+          </nav>
           <a
             href={bookingUrl}
-            className="inline-flex min-h-12 items-center rounded-full bg-cream px-4 text-sm font-semibold text-cocoa underline underline-offset-4 md:bg-transparent md:px-0"
+            className="inline-flex min-h-11 items-center rounded-full bg-walnut px-5 text-sm font-bold text-white transition hover:opacity-90"
           >
             予約ページへ
           </a>
         </div>
+      </header>
 
-        <div className="mx-auto max-w-6xl pt-7 md:pt-12">
-          <div className="mb-5 rounded-[1.5rem] border border-almond bg-white/90 p-5 shadow-sm md:hidden">
-            <p className="text-xs font-bold tracking-[0.14em] text-sage">大阪・関目高殿駅 徒歩1分</p>
-            <h1 className="mt-3 text-3xl font-bold leading-snug text-walnut">
+      <section className="relative overflow-hidden px-4 pb-14 pt-10 md:px-6 md:pb-20 md:pt-16">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.05fr_0.95fr] md:gap-14">
+          <div>
+            <p className="inline-flex items-center rounded-full border border-sage/40 bg-white px-4 py-1.5 text-xs font-bold tracking-[0.08em] text-sage">
+              大阪・関目高殿駅 徒歩1分／完全予約制
+            </p>
+            <h1 className="mt-6 text-[34px] font-semibold leading-[1.35] text-walnut md:text-5xl md:leading-[1.3]">
               大阪の増毛エクステ専門店
             </h1>
-            <p className="mt-3 text-[15px] leading-7 text-cocoa">
+            <p className="mt-4 font-serif text-lg leading-relaxed text-cocoa md:text-xl">
+              分け目・つむじ・前髪に、自然なボリュームを。
+            </p>
+            <p className="mt-4 max-w-xl text-[15px] leading-8 text-cocoa">
               完全予約制の増毛エクステ専門プライベートサロン。必要な部分に必要な本数だけ、自然に髪の印象を整えます。
             </p>
-            <div className="mt-5">
+            <div className="mt-8 max-w-xl">
               <CTAButtons />
             </div>
+            <p className="mt-4 text-xs leading-6 text-cocoa/75">
+              口コミ評価：
+              <a href={bookingUrl} className="underline underline-offset-4">
+                Hot Pepper Beauty
+              </a>
+              （2026年9月28日確認）
+            </p>
           </div>
-          <p className="sr-only md:not-sr-only md:mb-7 md:text-4xl md:font-bold md:leading-tight md:text-walnut">
-            大阪で自然な増毛エクステならsmily
-          </p>
-          <div className="relative -mx-4 overflow-hidden rounded-none bg-linen shadow-soft sm:mx-0 sm:rounded-[1.5rem] md:rounded-[2rem]">
+          <div className="relative mx-auto w-full max-w-[300px] md:max-w-[340px]">
+            <div className="absolute -inset-3 rounded-[2.2rem] border border-gold/40" aria-hidden="true" />
             <Image
               src="/smily-main-hero-v2.png"
               alt="分け目・つむじ・前髪に自然なボリュームを。大阪・関目高殿駅すぐの増毛エクステ専門プライベートサロン。"
               width={1536}
               height={1024}
               priority
-              sizes="(max-width: 1200px) 100vw, 1152px"
-              className="block h-auto w-full"
-            />
-            <a
-              href={bookingUrl}
-              aria-label="空席確認・予約する"
-              className="hidden rounded-full focus:outline-none focus:ring-4 focus:ring-blush/50 md:absolute md:left-[4.6%] md:top-[66%] md:block md:h-[8.8%] md:w-[23.8%]"
-            />
-            <a
-              href={lineUrl}
-              aria-label="LINEで相談する"
-              className="hidden rounded-full focus:outline-none focus:ring-4 focus:ring-blush/50 md:absolute md:left-[29.3%] md:top-[66%] md:block md:h-[8.8%] md:w-[22.6%]"
+              sizes="(max-width: 768px) 100vw, 560px"
+              className="relative block aspect-[5/8] w-full rounded-[2rem] object-cover object-right shadow-soft"
             />
           </div>
+        </div>
 
-          <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="mx-auto mt-12 max-w-6xl">
+          <div className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-almond bg-almond/70 sm:grid-cols-3 lg:grid-cols-5">
             {trustHighlights.map((item) => (
-              <div key={item.label} className="rounded-2xl border border-almond bg-white/90 p-4 shadow-sm">
-                <p className="text-xs font-bold tracking-[0.12em] text-sage">{item.label}</p>
-                <p className="mt-1 text-lg font-bold text-walnut">{item.value}</p>
+              <div key={item.label} className="bg-white p-4 md:p-5">
+                <p className="text-[11px] font-bold tracking-[0.14em] text-sage">{item.label}</p>
+                <p className="mt-1.5 font-serif text-lg font-semibold text-walnut">{item.value}</p>
                 <p className="mt-1 text-[13px] leading-5 text-cocoa">{item.note}</p>
               </div>
             ))}
           </div>
-          <p className="mt-3 text-right text-xs leading-5 text-cocoa/75">
-            口コミ評価：
-            <a href={bookingUrl} className="underline underline-offset-4">
-              Hot Pepper Beauty
-            </a>
-            （2026年9月28日確認）
-          </p>
         </div>
       </section>
 
@@ -532,7 +534,7 @@ export default function Home() {
             </a>
             <a
               href={lineUrl}
-              className="inline-flex min-h-14 items-center justify-center rounded-full border border-white/35 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10"
+              className="inline-flex min-h-14 items-center justify-center rounded-full bg-line px-6 py-3 text-sm font-bold text-white transition hover:opacity-90"
             >
               LINEで相談する
             </a>
@@ -545,7 +547,7 @@ export default function Home() {
           <a href={bookingUrl} className="inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-3 text-sm font-bold text-white">
             予約する
           </a>
-          <a href={lineUrl} className="inline-flex min-h-12 items-center justify-center rounded-full border border-cocoa/25 bg-cream px-3 text-sm font-bold text-cocoa">
+          <a href={lineUrl} className="inline-flex min-h-12 items-center justify-center rounded-full bg-line px-3 text-sm font-bold text-white">
             LINE相談
           </a>
         </div>

@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  color: #3f3028;
-  background: #fbf7f0;
+  color: #21312a;
+  background: #f7f4ee;
 }
 
 html {
@@ -13,10 +13,17 @@ html {
 
 body {
   margin: 0;
-  background:
-    radial-gradient(circle at top left, rgba(217, 155, 140, 0.14), transparent 32rem),
-    linear-gradient(180deg, #fbf7f0 0%, #fffaf5 48%, #fbf7f0 100%);
-  color: #3f3028;
+  background: #f7f4ee;
+  color: #21312a;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif), "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", YuMincho, serif;
+  letter-spacing: 0.02em;
 }
 
 * {
@@ -24,16 +31,16 @@ body {
 }
 
 ::selection {
-  background: #d99b8c;
+  background: #52705c;
   color: #fff;
 }
 
 .section-pad {
-  padding: 4.5rem 1rem;
+  padding: 5rem 1rem;
 }
 
 @media (min-width: 768px) {
   .section-pad {
-    padding: 6rem 1.5rem;
+    padding: 7rem 1.5rem;
   }
 }

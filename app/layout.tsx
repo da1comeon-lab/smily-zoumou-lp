@@ -1,6 +1,21 @@
 import type { Metadata } from "next";
+import { Noto_Sans_JP, Noto_Serif_JP } from "next/font/google";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
+
+const notoSans = Noto_Sans_JP({
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-sans",
+  display: "swap"
+});
+
+const notoSerif = Noto_Serif_JP({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-serif",
+  display: "swap"
+});
 
 const siteTitle = "大阪・関目高殿の増毛エクステ｜分け目・つむじのボリューム相談｜smily";
 const siteDescription =
@@ -50,8 +65,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ja">
-      <body>{children}</body>
+    <html lang="ja" className={`${notoSans.variable} ${notoSerif.variable}`}>
+      <body className="font-sans">{children}</body>
     </html>
   );
 }
