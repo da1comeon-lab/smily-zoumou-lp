@@ -270,6 +270,11 @@ export const blogLinks = [
     title: "よくある質問",
     href: "/blog/faq",
     excerpt: "本数、シャンプー、リペア、相談予約、他店施術についてまとめました。"
+  },
+  {
+    title: "ワカメで髪は増える？",
+    href: "/blog/ikumo-myth-wakame",
+    excerpt: "ワカメや海藻を食べると髪が増えるのか。ガイドラインなどの情報をもとに、結論から正直にお話しします。"
   }
 ];
 

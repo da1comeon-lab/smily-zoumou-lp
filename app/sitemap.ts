@@ -9,7 +9,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog", priority: 0.7 },
     { path: "/blog/about-zoumou-extension", priority: 0.75 },
     { path: "/blog/repair", priority: 0.7 },
-    { path: "/blog/faq", priority: 0.7 }
+    { path: "/blog/faq", priority: 0.7 },
+    { path: "/blog/ikumo-myth-wakame", priority: 0.7 }
   ];
 
   return paths.map((item) => ({
