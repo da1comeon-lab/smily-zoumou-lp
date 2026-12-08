@@ -10,7 +10,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/about-zoumou-extension", priority: 0.75 },
     { path: "/blog/repair", priority: 0.7 },
     { path: "/blog/faq", priority: 0.7 },
-    { path: "/blog/ikumo-myth-wakame", priority: 0.7 }
+    { path: "/blog/ikumo-myth-wakame", priority: 0.7 },
+    { path: "/blog/ikumo-effect-period", priority: 0.7 },
+    { path: "/blog/ikumo-shampoo-role", priority: 0.7 },
+    { path: "/blog/ikumo-aga-and-ikumozai", priority: 0.7 },
+    { path: "/blog/ikumo-myth-kurogoma", priority: 0.7 },
+    { path: "/blog/ikumo-myth-scalp-massage", priority: 0.7 },
+    { path: "/blog/ikumo-salon-or-clinic", priority: 0.7 },
+    { path: "/blog/ikumo-wakeme-while-care", priority: 0.7 },
+    { path: "/blog/ikumo-no-effect-review", priority: 0.7 },
+    { path: "/blog/ikumo-yametara", priority: 0.7 },
+    { path: "/blog/ikumo-tsumuji-first-step", priority: 0.7 },
+    { path: "/blog/ikumo-thin-look-arrange", priority: 0.7 },
+    { path: "/blog/ikumo-cost-thinking", priority: 0.7 },
+    { path: "/blog/ikumo-sleep-food-habit", priority: 0.7 },
+    { path: "/blog/ikumo-myth-supplement", priority: 0.7 },
+    { path: "/blog/ikumo-myth-zinc", priority: 0.7 },
+    { path: "/blog/ikumo-myth-cut-thicker", priority: 0.7 },
+    { path: "/blog/ikumo-myth-hat", priority: 0.7 },
+    { path: "/blog/ikumo-myth-gray-hair-pluck", priority: 0.7 },
+    { path: "/blog/ikumo-myth-daily-shampoo", priority: 0.7 }
   ];
 
   return paths.map((item) => ({

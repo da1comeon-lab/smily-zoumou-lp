@@ -275,6 +275,101 @@ export const blogLinks = [
     title: "ワカメで髪は増える？",
     href: "/blog/ikumo-myth-wakame",
     excerpt: "ワカメや海藻を食べると髪が増えるのか。ガイドラインなどの情報をもとに、結論から正直にお話しします。"
+  },
+  {
+    title: "育毛剤の効果はいつから？",
+    href: "/blog/ikumo-effect-period",
+    excerpt: "育毛剤の効果を感じるまでの期間の目安と、待っている間に見た目を整える方法をお話しします。"
+  },
+  {
+    title: "育毛シャンプーで生える？",
+    href: "/blog/ikumo-shampoo-role",
+    excerpt: "シャンプーの本当の役割と、できること・できないことを正直に整理します。"
+  },
+  {
+    title: "AGAと育毛剤の違い",
+    href: "/blog/ikumo-aga-and-ikumozai",
+    excerpt: "AGAという言葉と、育毛剤・発毛剤の区分を、公的な情報をもとに整理します。"
+  },
+  {
+    title: "黒ゴマで髪は黒くなる？",
+    href: "/blog/ikumo-myth-kurogoma",
+    excerpt: "黒ゴマで白髪が黒くなる・髪が増えるという話に、根拠はあるのかお話しします。"
+  },
+  {
+    title: "頭皮マッサージで生える？",
+    href: "/blog/ikumo-myth-scalp-massage",
+    excerpt: "頭皮マッサージで髪が生えるという話について、研究で分かっていることを整理します。"
+  },
+  {
+    title: "育毛サロンとクリニックの違い",
+    href: "/blog/ikumo-salon-or-clinic",
+    excerpt: "相談先の役割の違いを、一般的な情報で整理します。"
+  },
+  {
+    title: "育毛中の分け目の整え方",
+    href: "/blog/ikumo-wakeme-while-care",
+    excerpt: "育毛を続ける間、分け目の見た目を整える工夫をお話しします。"
+  },
+  {
+    title: "育毛の効果を感じない時は",
+    href: "/blog/ikumo-no-effect-review",
+    excerpt: "効果を感じないときに見直したい、使い方・期間・相談先の順番を整理します。"
+  },
+  {
+    title: "育毛剤をやめたらどうなる？",
+    href: "/blog/ikumo-yametara",
+    excerpt: "続けるか迷ったときに考えることを、添付文書の考え方から整理します。"
+  },
+  {
+    title: "つむじが気になり始めたら",
+    href: "/blog/ikumo-tsumuji-first-step",
+    excerpt: "まず確認したいことと、始める順番をお話しします。"
+  },
+  {
+    title: "薄く見える部分の整え方",
+    href: "/blog/ikumo-thin-look-arrange",
+    excerpt: "毎朝の工夫から増毛エクステまで、見た目を整える方法を整理します。"
+  },
+  {
+    title: "育毛を続ける費用の考え方",
+    href: "/blog/ikumo-cost-thinking",
+    excerpt: "月額×期間で見る費用の考え方と、当店の都度払いの話をお話しします。"
+  },
+  {
+    title: "睡眠や食事は髪に関係する？",
+    href: "/blog/ikumo-sleep-food-habit",
+    excerpt: "言われていることと、根拠のあることを分けて整理します。"
+  },
+  {
+    title: "育毛サプリで生える？",
+    href: "/blog/ikumo-myth-supplement",
+    excerpt: "育毛サプリで髪が生えるという話に、十分な根拠があるのかお話しします。"
+  },
+  {
+    title: "亜鉛サプリで髪は増える？",
+    href: "/blog/ikumo-myth-zinc",
+    excerpt: "欠乏していない人が飲む場合の根拠と、摂りすぎの注意を整理します。"
+  },
+  {
+    title: "髪を切ると太くなる？",
+    href: "/blog/ikumo-myth-cut-thicker",
+    excerpt: "太く感じる理由は断面にあります。仕組みからお話しします。"
+  },
+  {
+    title: "帽子をかぶるとハゲる？",
+    href: "/blog/ikumo-myth-hat",
+    excerpt: "通常のかぶり方でハゲるという根拠があるのか、例外も含めて整理します。"
+  },
+  {
+    title: "白髪を抜くと増える？",
+    href: "/blog/ikumo-myth-gray-hair-pluck",
+    excerpt: "増えない理由と、抜くこと自体をおすすめしない理由をお話しします。"
+  },
+  {
+    title: "毎日シャンプーすると抜ける？",
+    href: "/blog/ikumo-myth-daily-shampoo",
+    excerpt: "洗うときに目立つ抜け毛の正体と、洗髪頻度の考え方を整理します。"
   }
 ];
 
