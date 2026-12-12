@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  color: #21312a;
-  background: #f7f4ee;
+  color: #3e362e;
+  background: #faf7f1;
 }
 
 html {
@@ -13,8 +13,10 @@ html {
 
 body {
   margin: 0;
-  background: #f7f4ee;
-  color: #21312a;
+  background: #faf7f1;
+  color: #3e362e;
+  font-size: 17px;
+  line-height: 1.8;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -31,7 +33,7 @@ h3 {
 }
 
 ::selection {
-  background: #52705c;
+  background: #7d8471;
   color: #fff;
 }
 
@@ -42,5 +44,11 @@ h3 {
 @media (min-width: 768px) {
   .section-pad {
     padding: 7rem 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 76px;
   }
 }

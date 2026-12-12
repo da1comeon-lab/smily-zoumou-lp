@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Noto_Sans_JP, Noto_Serif_JP } from "next/font/google";
 import { siteUrl } from "@/lib/site-url";
+import { StickyCTA } from "@/components/StickyCTA";
+import { Analytics } from "@/components/Analytics";
 import "./globals.css";
 
 const notoSans = Noto_Sans_JP({
@@ -19,7 +21,7 @@ const notoSerif = Noto_Serif_JP({
 
 const siteTitle = "大阪・関目高殿の増毛エクステ｜分け目・つむじのボリューム相談｜smily";
 const siteDescription =
-  "大阪市旭区、関目高殿駅徒歩1分の増毛エクステ専門サロンsmily。分け目・つむじ・前髪の気になる部分に必要な本数をご提案。初回400本8,000円から。完全予約制、1席のプライベート空間。";
+  "大阪市旭区、関目高殿駅徒歩1分の増毛エクステ専門サロンsmily。分け目・つむじ・前髪に今ある髪を活かす増毛エクステ。初回400本8,000円、800本13,000円。高額な契約・回数券なしの完全都度払い、完全個室・マンツーマン施術。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -66,7 +68,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja" className={`${notoSans.variable} ${notoSerif.variable}`}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">{children}<StickyCTA /><Analytics /></body>
     </html>
   );
 }

@@ -323,7 +323,7 @@ export default function NorikaePage() {
             {[
               ["店舗名", "増毛エクステサロンsmily"],
               ["住所", "大阪府大阪市旭区高殿4丁目22-22 ジョイテル高殿311"],
-              ["最寄り駅", "大阪市営地下鉄谷町線「関目高殿」駅 4番出口"],
+              ["最寄り駅", "Osaka Metro 谷町線「関目高殿」駅 4番出口"],
               ["営業時間", "10:00〜20:00。完全予約制のため、予約がある日のみ営業。"],
               ["席数", "セット面1席"],
               ["スタッフ", "スタイリスト1人"],
@@ -347,16 +347,6 @@ export default function NorikaePage() {
         </div>
       </section>
 
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-almond bg-white/94 p-3 shadow-[0_-12px_30px_rgba(63,48,40,0.10)] backdrop-blur md:hidden">
-        <div className="mx-auto grid max-w-md grid-cols-2 gap-2">
-          <a href={lineUrl} className="inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-3 text-sm font-bold text-white">
-            LINE相談
-          </a>
-          <a href={bookingUrl} className="inline-flex min-h-12 items-center justify-center rounded-full border border-cocoa/25 bg-cream px-3 text-sm font-bold text-cocoa">
-            予約する
-          </a>
-        </div>
-      </div>
     </main>
   );
 }
