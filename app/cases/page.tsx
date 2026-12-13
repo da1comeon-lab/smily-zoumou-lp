@@ -58,10 +58,10 @@ export default function CasesPage() {
         </div>
 
         <div className="mt-10 space-y-10">
-          {beforeAfterItems.map((item) => (
+          {beforeAfterItems.map((item, index) => (
             <article key={item.title} id={`case-${item.title}`} className="overflow-hidden rounded-[1.75rem] border border-almond bg-white shadow-soft md:grid md:grid-cols-2">
               <div className="bg-cream p-2 md:p-3">
-                <img src={item.imageSrc} alt={item.imageAlt} loading="lazy" width={1455} height={740} className="block aspect-[1455/740] h-auto w-full rounded-2xl" />
+                <img src={item.imageSrc} alt={item.imageAlt} loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "auto"} width={1455} height={740} className="block aspect-[1455/740] h-auto w-full rounded-2xl" />
               </div>
               <div className="p-6 md:p-8">
                 <h2 className="text-xl font-bold text-walnut">{item.title}</h2>
