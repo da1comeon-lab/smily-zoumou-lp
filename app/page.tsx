@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { CTAButtons } from "@/components/CTAButtons";
 import { SectionHeading } from "@/components/SectionHeading";
-import { Simulator } from "@/components/Simulator";
 import {
   beforeAfterItems,
   bookingUrl,
@@ -311,14 +310,14 @@ export default function Home() {
         </p>
       </section>
 
-      {/* 5. メンテナンス料金・年間維持費 */}
+      {/* 5. メンテナンスについて */}
       <section id="maintenance" className="section-pad bg-white/70">
         <SectionHeading
           eyebrow="Maintenance"
-          title="メンテナンス料金・年間維持費"
-          lead="増毛エクステは、付けた後のメンテナンスまで含めて費用を考えることが大切です。リペア料金と、年間の目安を試算できるシミュレーターをご用意しました。"
+          title="メンテナンスについて"
+          lead="増毛エクステは、付けた後のメンテナンスまで含めて費用を考えることが大切です。リペア料金はこちらです。メンテナンスの周期や必要な本数には個人差があります。"
         />
-        <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[0.85fr_1.15fr]">
+        <div className="mx-auto max-w-3xl">
           <div className="rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft">
             <h3 className="text-lg font-bold text-walnut">リペア料金</h3>
             <ul className="mt-4 space-y-3">
@@ -338,10 +337,9 @@ export default function Home() {
               <li>・必要な本数だけ追加できます</li>
             </ul>
           </div>
-          <Simulator />
         </div>
         <div className="mx-auto mt-8 max-w-md">
-          <CTAButtons stacked location="top-simulator" />
+          <CTAButtons stacked location="top-maintenance" />
         </div>
       </section>
 

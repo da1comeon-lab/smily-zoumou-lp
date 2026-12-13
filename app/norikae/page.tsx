@@ -7,14 +7,13 @@ import {
   norikaeDeclarations,
   norikaeFaqs,
   norikaePrices,
-  norikaeSimulation,
   norikaeSteps
 } from "@/lib/site-data";
 import { siteUrl } from "@/lib/site-url";
 
 const pageTitle = "他店からの乗り換え｜増毛エクステの乗り換え価格・流れ｜大阪・関目高殿 smily";
 const pageDescription =
-  "他店で増毛エクステを付けている方の乗り換えページ。他店分は仕様上、外せないうえそのまま使うこともできないため、今付いている分が付け替えのタイミングになった時に当店のエクステを新規に付けます。乗り換え価格400本7,000円〜、年間費用の試算、乗り換えの流れを掲載。相談はLINEで無料、契約・回数券・物販なしの完全都度払い、男性も可。大阪市旭区・関目高殿駅、完全個室1席。";
+  "他店で増毛エクステを付けている方の乗り換えページ。他店分は仕様上、外せないうえそのまま使うこともできないため、今付いている分が付け替えのタイミングになった時に当店のエクステを新規に付けます。乗り換え価格400本7,000円〜、乗り換えの流れを掲載。相談はLINEで無料、契約・回数券・物販なしの完全都度払い、男性も可。大阪市旭区・関目高殿駅、完全個室1席。";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -223,39 +222,20 @@ export default function NorikaePage() {
 
       <section className="section-pad bg-white/70">
         <SectionHeading
-          eyebrow="Simulation"
-          title="年間でいくらになるか"
-          lead="初回は付け替えのタイミングで当店分を新規装着し、2回目以降のリペアは当店で付けた分のリペア、という前提の試算例です。"
+          eyebrow="Maintenance"
+          title="乗り換え後のメンテナンスについて"
+          lead="乗り換え後は、当店で付けた分のリペアで維持していきます。費用は1回ごとの料金で決まります。"
         />
-        <div className="mx-auto grid max-w-6xl gap-6 lg:grid-cols-2">
-          {norikaeSimulation.map((model) => (
-            <section key={model.model} className="rounded-[1.75rem] border border-almond bg-white p-5 shadow-soft">
-              <h3 className="text-lg font-bold leading-7 text-walnut">{model.model}</h3>
-              <div className="mt-4 space-y-3">
-                {model.rows.map(([when, what, price]) => (
-                  <div key={when} className="rounded-2xl bg-cream p-4">
-                    <p className="text-xs font-bold tracking-[0.12em] text-sage">{when}</p>
-                    <p className="mt-2 text-sm leading-6 text-cocoa">{what}</p>
-                    <p className="mt-2 text-base font-bold text-walnut">{price}</p>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-4 rounded-full bg-linen px-4 py-2 text-center text-sm font-bold text-walnut">{model.total}</p>
-            </section>
-          ))}
-        </div>
-        <div className="mx-auto mt-6 max-w-4xl space-y-3 text-sm leading-7 text-cocoa">
+        <div className="mx-auto max-w-4xl space-y-3 text-sm leading-7 text-cocoa">
           <p>
-            増毛1,000本維持の年間目安として、メディアでは年間15万〜24万円という数字が紹介されています（各メディア等の公開情報を2026年12月3日に確認）。今通っているお店で、去年1年間に合計いくら払ったか思い出してみてください。その金額と比べて、無理のない方を選んでください。
+            リペアは1時間4,000円、2時間8,000円です。メンテナンスの周期（1〜2か月に1回が目安）、1回のリペア時間、追加する本数はお客様によって異なるため、年間の合計金額は人によって大きく変わります。そのため、一律の年間金額は掲載していません。
           </p>
-          <p className="text-xs leading-6 text-cocoa/75">
-            ※試算はモデルケースです。リペアの頻度（当店推奨は1〜2か月に1回）、追加する本数、髪の状態で実際の金額は変わります。正確な年間目安は、LINE相談で今の状態を見てからお伝えします。
-          </p>
-          <p className="text-xs leading-6 text-cocoa/75">
-            ※当店は契約・回数券・物販なしの完全都度払いのため、試算以外の費用が後から発生することはありません。
+          <p>
+            ご自身の場合の目安は、LINE相談で今の状態を見てからお伝えします。当店は契約・回数券・物販なしの完全都度払いのため、表示料金以外の費用が後から発生することはありません。
           </p>
         </div>
       </section>
+
 
       <section className="section-pad">
         <SectionHeading
@@ -273,7 +253,7 @@ export default function NorikaePage() {
           ))}
         </div>
         <p className="mx-auto mt-6 max-w-3xl rounded-2xl border border-almond bg-cream p-5 text-center text-sm leading-7 text-cocoa">
-          「今付いているエクステをそのまま使いたい」という方には、当店の乗り換えは合いません。再利用はできない代わりに、乗り換え価格と完全都度払いで、年間の総額を抑える形をご提案しています。
+          「今付いているエクステをそのまま使いたい」という方には、当店の乗り換えは合いません。再利用はできない代わりに、乗り換え価格と完全都度払いで、1回ごとの料金が先に分かる形をご提案しています。
         </p>
       </section>
 

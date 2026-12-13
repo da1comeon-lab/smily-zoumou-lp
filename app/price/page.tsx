@@ -1,13 +1,11 @@
 import type { Metadata } from "next";
 import { CTAButtons } from "@/components/CTAButtons";
-import { SectionHeading } from "@/components/SectionHeading";
-import { Simulator } from "@/components/Simulator";
 import { blogLinks, fittingPrices, menuGroups, repairPrices } from "@/lib/site-data";
 import { siteUrl } from "@/lib/site-url";
 
-const pageTitle = "増毛エクステの料金・年間維持費｜大阪・関目高殿 smily";
+const pageTitle = "増毛エクステの料金｜大阪・関目高殿 smily";
 const pageDescription =
-  "増毛エクステの装着料金（400本8,000円〜2,000本28,000円）、リペア料金（1時間4,000円／2時間8,000円）、乗り換え料金と年間維持費の試算。大阪・関目高殿のsmilyは高額な契約・回数券なしの完全都度払いです。";
+  "増毛エクステの装着料金（400本8,000円〜2,000本28,000円）、リペア料金（1時間4,000円／2時間8,000円）、乗り換え料金。大阪・関目高殿のsmilyは高額な契約・回数券なしの完全都度払いです。";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -29,7 +27,7 @@ const breadcrumbJsonLd = {
   "@type": "BreadcrumbList",
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: siteUrl },
-    { "@type": "ListItem", position: 2, name: "料金・年間維持費", item: `${siteUrl}/price` }
+    { "@type": "ListItem", position: 2, name: "料金", item: `${siteUrl}/price` }
   ]
 };
 
@@ -41,10 +39,10 @@ export default function PricePage() {
         <nav className="text-sm font-bold text-sage" aria-label="パンくず">
           <a href="/" className="underline underline-offset-4">ホーム</a>
           <span className="mx-2 text-cocoa">/</span>
-          <span className="text-cocoa">料金・年間維持費</span>
+          <span className="text-cocoa">料金</span>
         </nav>
         <h1 className="mt-6 font-serif text-3xl font-bold leading-tight text-walnut md:text-4xl">
-          増毛エクステの料金・年間維持費
+          増毛エクステの料金
         </h1>
         <p className="mt-4 max-w-3xl text-base leading-8 text-cocoa">
           smilyの料金は、初回の装着料金だけでなく、続ける場合のリペア料金まで先に分かる形にしています。高額な契約や回数券の購入は必要なく、完全都度払いです。必要なときに、必要な本数だけ追加できます。
@@ -93,12 +91,6 @@ export default function PricePage() {
           </p>
         </section>
 
-        <div className="mt-10">
-          <SectionHeading eyebrow="Simulator" title="年間維持費シミュレーター" lead="初回本数・メンテナンス周期・リペア時間・追加装着の回数を選ぶと、初年度の合計費用と、初回費用がかからない2年目以降の年間維持費・月平均が試算できます。" />
-          <div className="mx-auto max-w-4xl">
-            <Simulator />
-          </div>
-        </div>
 
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {menuGroups.map((group) => (
