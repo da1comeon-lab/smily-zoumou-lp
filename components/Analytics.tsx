@@ -17,6 +17,7 @@ export function Analytics() {
       if (!target) return;
       w.gtag?.("event", "cta_click", {
         cta_type: target.dataset.cta ?? "unknown",
+        cta_location: target.dataset.ctaLocation ?? "unknown",
         page_path: window.location.pathname
       });
     };

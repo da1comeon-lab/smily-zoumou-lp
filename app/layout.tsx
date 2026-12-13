@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Noto_Sans_JP, Noto_Serif_JP } from "next/font/google";
 import { siteUrl } from "@/lib/site-url";
 import { StickyCTA } from "@/components/StickyCTA";
+import { SiteHeader } from "@/components/SiteHeader";
 import { Analytics } from "@/components/Analytics";
 import "./globals.css";
 
@@ -68,7 +69,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ja" className={`${notoSans.variable} ${notoSerif.variable}`}>
-      <body className="font-sans">{children}<StickyCTA /><Analytics /></body>
+      <body className="font-sans"><SiteHeader />{children}<StickyCTA /><Analytics /></body>
     </html>
   );
 }

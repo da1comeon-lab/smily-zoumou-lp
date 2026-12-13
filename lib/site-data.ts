@@ -104,6 +104,38 @@ export const beforeAfterItems = [
   }
 ];
 
+// 施術事例はこの配列に追加するだけで、トップと /cases の両方に反映されます。
+// ageGroup（年代）は掲載許可が確認できた実例のみ設定してください（未設定なら表示されません）。
+export type CaseItem = (typeof beforeAfterItems)[number] & { ageGroup?: string };
+
+// 本数ごとの違いの比較（実料金・既存の目安の範囲）
+export const countComparison = [
+  { count: "400本", area: "前髪など、範囲が狭い部分", time: "約60分", price: "¥8,000" },
+  { count: "800本", area: "分け目など、しっかりカバーしたい部分（初めての方の標準的な目安）", time: "約120分", price: "¥13,000" },
+  { count: "1,200本", area: "つむじ・頭頂部など、範囲が広めの部分", time: "約120分〜", price: "¥18,000" }
+];
+
+// 口コミ本文の掲載用データ。掲載許可が確認できた実在の口コミだけをここに追加してください。
+// 空の間は、ページ側で口コミ本文セクション自体が表示されません（評価数値とHPBリンクのみ）。
+export type CustomerReview = { text: string; person: string; category: string };
+export const customerReviews: CustomerReview[] = [];
+
+// メリットと、知っておきたい注意点（デメリット）
+export const merits = [
+  "今ある自毛を活かして、自然なボリュームアップを目指せます",
+  "分け目・つむじ・前髪など、気になる部分だけに必要な本数を付けられます",
+  "付けたまま普段どおりシャンプーやドライヤーが使えます",
+  "完全都度払いで、必要なときに必要な本数だけ追加できます"
+];
+
+export const cautions = [
+  "定期的なメンテナンス（リペア）が必要です。一度付けて終わりではありません",
+  "自毛の状態によっては、施術できない場合があります",
+  "自毛の成長に伴い、装着位置（結び目）が根元から離れていきます",
+  "自然に抜ける髪と一緒に、装着したエクステも抜ける場合があります",
+  "発毛・育毛を目的とした施術ではありません。髪が生えるものではありません"
+];
+
 export const menuGroups = [
   {
     title: "初回",
@@ -566,11 +598,11 @@ export const ownerMessage = [
 ];
 
 export const fittingPrices = [
-  { count: "400本", price: 8000, time: "約60分" },
-  { count: "800本", price: 13000, time: "約120分", recommended: true },
-  { count: "1,200本", price: 18000, time: "約120分〜" },
-  { count: "1,600本", price: 23000, time: "約150分〜" },
-  { count: "2,000本", price: 28000, time: "約180分〜" }
+  { count: "400本", price: 8000, time: "約60分", perUnit: "20円" },
+  { count: "800本", price: 13000, time: "約120分", perUnit: "16.25円", recommended: true },
+  { count: "1,200本", price: 18000, time: "約120分〜", perUnit: "15円" },
+  { count: "1,600本", price: 23000, time: "約150分〜", perUnit: "約14.38円" },
+  { count: "2,000本", price: 28000, time: "約180分〜", perUnit: "14円" }
 ];
 
 export const repairPrices = [

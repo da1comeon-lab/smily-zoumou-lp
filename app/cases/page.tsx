@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { CTAButtons } from "@/components/CTAButtons";
 import { SectionHeading } from "@/components/SectionHeading";
-import { beforeAfterItems } from "@/lib/site-data";
+import { beforeAfterItems, blogLinks, countComparison } from "@/lib/site-data";
 import { siteUrl } from "@/lib/site-url";
 
 const pageTitle = "施術事例一覧｜前髪・分け目・つむじの増毛エクステ｜大阪 smily";
@@ -18,7 +18,8 @@ export const metadata: Metadata = {
     url: `${siteUrl}/cases`,
     siteName: "増毛エクステサロンsmily",
     type: "website",
-    locale: "ja_JP"
+    locale: "ja_JP",
+    images: [{ url: "/before-after-part.webp", width: 1200, height: 900, alt: "大阪の増毛エクステ施術例 分け目800本の仕上がりイメージ" }]
   }
 };
 
@@ -31,7 +32,7 @@ const breadcrumbJsonLd = {
   ]
 };
 
-const categories = ["前髪", "分け目", "つむじ", "頭頂部"];
+const categories = beforeAfterItems.map((item) => item.title);
 
 export default function CasesPage() {
   return (
@@ -66,6 +67,9 @@ export default function CasesPage() {
                 <h2 className="text-xl font-bold text-walnut">{item.title}</h2>
                 <p className="mt-3 text-base leading-7 text-cocoa">{item.caption}</p>
                 <dl className="mt-5 space-y-2 text-base leading-7 text-cocoa">
+                  {(item as { ageGroup?: string }).ageGroup ? (
+                    <div className="flex gap-3"><dt className="w-24 shrink-0 font-bold text-walnut">年代</dt><dd>{(item as { ageGroup?: string }).ageGroup}</dd></div>
+                  ) : null}
                   <div className="flex gap-3"><dt className="w-24 shrink-0 font-bold text-walnut">装着本数</dt><dd>{item.estimate.replace("目安：", "")}</dd></div>
                   <div className="flex gap-3"><dt className="w-24 shrink-0 font-bold text-walnut">施術時間</dt><dd>{item.time}</dd></div>
                   <div className="flex gap-3"><dt className="w-24 shrink-0 font-bold text-walnut">施術料金</dt><dd>{item.price}（初回料金の目安）</dd></div>
@@ -75,21 +79,54 @@ export default function CasesPage() {
             </article>
           ))}
 
-          <article id="case-頭頂部" className="rounded-[1.75rem] border border-dashed border-almond bg-white/60 p-6 md:p-8">
-            <h2 className="text-xl font-bold text-walnut">頭頂部</h2>
-            <p className="mt-3 text-base leading-7 text-cocoa">
-              頭頂部の事例は現在準備中です。掲載できる実例が整い次第、こちらに追加します。本数の目安や料金は
-              <a href="/price" className="mx-1 font-bold text-sage underline underline-offset-4">料金ページ</a>
-              をご覧ください。
-            </p>
-          </article>
         </div>
+        <p className="mt-6 text-sm leading-7 text-cocoa">頭頂部など、ここに無い部位の事例は、掲載できる実例が整い次第追加します。</p>
 
         <p className="mt-8 text-sm leading-7 text-cocoa">
           ※本数や仕上がりは髪質・状態によって変わります。年代別の事例は、お客様の掲載許可が確認できたものから順次追加します。
         </p>
+
+        <section className="mt-12 overflow-hidden rounded-[1.75rem] border border-almond bg-white shadow-soft">
+          <h2 className="px-4 pt-6 text-lg font-bold text-walnut sm:px-6">400本・800本・1,200本の違い（目安）</h2>
+          <table className="mt-2 w-full text-left text-sm sm:text-base">
+            <thead>
+              <tr className="text-sm text-cocoa">
+                <th className="px-4 py-3 font-bold sm:px-6">本数</th>
+                <th className="px-3 py-3 font-bold sm:px-6">向いている部位の目安</th>
+                <th className="px-3 py-3 font-bold sm:px-6">施術時間</th>
+                <th className="px-4 py-3 text-right font-bold sm:px-6">初回料金</th>
+              </tr>
+            </thead>
+            <tbody>
+              {countComparison.map((row) => (
+                <tr key={row.count} className="border-t border-almond/70">
+                  <td className="px-4 py-4 font-bold text-walnut sm:px-6">{row.count}</td>
+                  <td className="px-3 py-4 text-cocoa sm:px-6">{row.area}</td>
+                  <td className="px-3 py-4 text-cocoa sm:px-6">{row.time}</td>
+                  <td className="px-4 py-4 text-right font-bold text-walnut sm:px-6">{row.price}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="px-4 pb-6 pt-2 text-sm leading-6 text-cocoa sm:px-6">
+            あくまで目安です。実際の必要本数は、自毛の状態とご希望の仕上がりで変わります。
+          </p>
+        </section>
+
+        <section className="mx-auto mt-12 max-w-4xl">
+          <h2 className="text-center text-xl font-bold text-walnut">部位ごとの詳しい記事</h2>
+          <div className="mt-5 grid gap-3 sm:grid-cols-3">
+            {[blogLinks[5], blogLinks[6], blogLinks[7]].map((post) => (
+              <a key={post.href} href={post.href} className="rounded-2xl border border-almond bg-white p-5 shadow-sm transition hover:shadow-soft">
+                <h3 className="text-base font-bold text-walnut">{post.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-cocoa">{post.excerpt}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+
         <div className="mx-auto mt-10 max-w-md">
-          <CTAButtons stacked />
+          <CTAButtons stacked location="cases-bottom" guide />
         </div>
       </div>
     </main>

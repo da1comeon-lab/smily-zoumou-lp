@@ -5,12 +5,14 @@ import { Simulator } from "@/components/Simulator";
 import {
   beforeAfterItems,
   bookingUrl,
+  cautions,
   concerns,
+  customerReviews,
   dormantPoints,
   faqs,
   fittingPrices,
   lineUrl,
-  menuGroups,
+  merits,
   ownerMessage,
   reasons,
   recommendedBlogLinks,
@@ -99,23 +101,6 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
-      <header className="sticky top-0 z-40 border-b border-almond/60 bg-cream/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 md:px-6">
-          <a href="#" className="font-serif text-base font-semibold tracking-wide text-walnut md:text-lg">
-            増毛エクステサロン<span className="ml-1 text-sage">smily</span>
-          </a>
-          <nav className="hidden items-center gap-7 text-sm font-medium text-cocoa lg:flex" aria-label="主要メニュー">
-            <a href="#cases" className="transition hover:text-walnut">施術事例</a>
-            <a href="#price" className="transition hover:text-walnut">料金</a>
-            <a href="/norikae" className="transition hover:text-walnut">他店からの乗り換え</a>
-            <a href="/blog" className="transition hover:text-walnut">記事</a>
-          </nav>
-          <a href={bookingUrl} data-cta="booking" className="inline-flex min-h-11 items-center rounded-full bg-walnut px-5 text-sm font-bold text-white transition hover:opacity-90">
-            予約ページへ
-          </a>
-        </div>
-      </header>
-
       {/* 1. ファーストビュー */}
       <section className="relative overflow-hidden px-4 pb-14 pt-10 md:px-6 md:pb-20 md:pt-16">
         <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.05fr_0.95fr] md:gap-14">
@@ -123,11 +108,12 @@ export default function Home() {
             <p className="inline-flex items-center rounded-full border border-sage/40 bg-white px-4 py-1.5 text-xs font-bold tracking-[0.08em] text-sage">
               大阪・関目エリアの増毛エクステ専門サロン／関目高殿駅 徒歩1分
             </p>
-            <h1 className="mt-6 text-[32px] font-semibold leading-[1.4] text-walnut md:text-5xl md:leading-[1.35]">
+            <h1 className="mt-6 text-base font-bold tracking-wide text-sage md:text-lg">大阪の増毛エクステ専門サロンsmily</h1>
+            <p className="mt-3 text-[32px] font-semibold leading-[1.4] text-walnut md:text-5xl md:leading-[1.35]" style={{ fontFamily: "var(--font-serif), serif" }}>
               分け目も、つむじも。
               <br />
               もっと自然に、もっと気軽に。
-            </h1>
+            </p>
             <p className="mt-5 font-serif text-lg leading-relaxed text-cocoa md:text-xl">
               今ある髪を活かす増毛エクステ。
             </p>
@@ -149,12 +135,18 @@ export default function Home() {
                 <p className="font-serif text-xl font-bold text-walnut">完全都度払い</p>
               </div>
             </div>
+            <p className="mt-4 max-w-xl text-sm leading-6 text-cocoa">
+              ※初回400本・800本は、ご新規の女性のお客様・平日限定のご予約が対象です。
+            </p>
+            <p className="mt-2 max-w-xl text-sm leading-6 text-cocoa">
+              800本は、分け目やつむじなど気になる部位を自然にカバーしやすい、初めての方の標準的な目安です（必要な本数は状態によって変わります）。
+            </p>
             <div className="mt-8 max-w-xl">
-              <CTAButtons />
+              <CTAButtons location="top-fv" guide />
             </div>
-            <p className="mt-4 text-sm leading-6 text-cocoa/85">
+            <p className="mt-4 text-sm leading-6 text-cocoa">
               口コミ評価 4.93：
-              <a href={bookingUrl} className="underline underline-offset-4">Hot Pepper Beauty の口コミを見る</a>
+              <a href={bookingUrl} data-cta="booking" data-cta-location="top-fv" className="underline underline-offset-4">Hot Pepper Beauty の口コミを見る</a>
             </p>
           </div>
           <div className="relative mx-auto w-full max-w-[300px] md:max-w-[340px]">
@@ -219,15 +211,18 @@ export default function Home() {
                   <div className="flex gap-2"><dt className="font-bold text-walnut">施術時間</dt><dd>{item.time}</dd></div>
                   <div className="flex gap-2"><dt className="font-bold text-walnut">施術料金</dt><dd>{item.price}（初回料金の目安）</dd></div>
                 </dl>
-                <p className="mt-2 text-xs leading-6 text-cocoa/80">{item.detail}</p>
+                <p className="mt-2 text-xs leading-6 text-cocoa">{item.detail}</p>
               </div>
             </article>
           ))}
         </div>
-        <p className="mx-auto mt-5 max-w-3xl text-center text-sm leading-6 text-cocoa/85">
+        <p className="mx-auto mt-5 max-w-3xl text-center text-sm leading-6 text-cocoa">
           本数や仕上がりは、髪質や状態によって変わります。
           <a href="/cases" className="ml-2 font-bold text-sage underline underline-offset-4">施術事例一覧を見る</a>
         </p>
+        <div className="mx-auto mt-8 max-w-md">
+          <CTAButtons stacked location="top-cases" />
+        </div>
       </section>
 
       {/* 3. 料金 */}
@@ -238,57 +233,35 @@ export default function Home() {
           lead="初回料金だけでなく、通常料金・リペア料金まで先に分かる料金体系です。高額な契約・回数券はなく、完全都度払いです。"
         />
         <div className="mx-auto max-w-4xl overflow-hidden rounded-[1.75rem] border border-almond bg-white shadow-soft">
-          <table className="w-full text-left text-base">
-            <caption className="px-6 pt-6 text-left text-lg font-bold text-walnut">増毛エクステ装着料金（初回）</caption>
+          <table className="w-full text-left text-sm sm:text-base">
+            <caption className="px-4 pt-6 text-left text-lg font-bold text-walnut sm:px-6">増毛エクステ装着料金（初回）</caption>
             <thead>
               <tr className="text-sm text-cocoa">
-                <th className="px-6 py-3 font-bold">装着本数</th>
-                <th className="px-6 py-3 font-bold">施術時間</th>
-                <th className="px-6 py-3 text-right font-bold">料金</th>
+                <th className="px-4 py-3 font-bold sm:px-6">装着本数</th>
+                <th className="px-3 py-3 font-bold sm:px-6">施術時間</th>
+                <th className="px-3 py-3 text-right font-bold sm:px-6">料金</th>
+                <th className="px-4 py-3 text-right font-bold sm:px-6">1本あたり</th>
               </tr>
             </thead>
             <tbody>
               {fittingPrices.map((row) => (
                 <tr key={row.count} className={`border-t border-almond/70 ${row.recommended ? "bg-linen/70" : ""}`}>
-                  <td className="px-6 py-4 font-bold text-walnut">
+                  <td className="px-4 py-4 font-bold text-walnut sm:px-6">
                     {row.count}
-                    {row.recommended ? <span className="ml-3 rounded-full bg-blush px-3 py-0.5 text-xs font-bold text-white">おすすめ</span> : null}
+                    {row.recommended ? <span className="ml-2 rounded-full bg-blush px-2 py-0.5 text-xs font-bold text-white sm:ml-3 sm:px-3">おすすめ</span> : null}
                   </td>
-                  <td className="px-6 py-4 text-cocoa">{row.time}</td>
-                  <td className="px-6 py-4 text-right font-serif text-lg font-bold text-walnut">¥{row.price.toLocaleString("ja-JP")}</td>
+                  <td className="px-3 py-4 text-cocoa sm:px-6">{row.time}</td>
+                  <td className="px-3 py-4 text-right font-serif text-lg font-bold text-walnut sm:px-6">¥{row.price.toLocaleString("ja-JP")}</td>
+                  <td className="px-4 py-4 text-right text-cocoa sm:px-6">{row.perUnit}</td>
                 </tr>
               ))}
             </tbody>
           </table>
-          <p className="px-6 pb-6 pt-2 text-sm leading-6 text-cocoa">
-            初回メニューはご新規の女性・平日のご予約が対象です。乗り換え料金・セットメニューは下の料金グループと
+          <p className="px-4 pb-6 pt-2 text-sm leading-6 text-cocoa sm:px-6">
+            初回メニューはご新規の女性・平日のご予約が対象です。本数が多いほど1本あたりの料金は下がりますが、必要な本数は気になる範囲と仕上がりのご希望で決まります。無理に多い本数をおすすめすることはありません。乗り換え料金・再来のセットメニューなど、すべての料金と適用条件は
             <a href="/price" className="font-bold text-sage underline underline-offset-4">料金ページ</a>
-            に掲載しています。
+            にまとめています。
           </p>
-        </div>
-
-        <div className="mx-auto mt-8 grid max-w-6xl gap-6 lg:grid-cols-3">
-          {menuGroups.map((group) => (
-            <section key={group.title} className="rounded-[1.75rem] border border-almond bg-white p-5 shadow-soft">
-              <h3 className="text-xl font-bold text-walnut">{group.title}</h3>
-              <p className="mt-2 min-h-12 text-sm leading-6 text-cocoa">{group.description}</p>
-              <div className="mt-5 space-y-3">
-                {group.menus.map((menu) => (
-                  <article key={menu.name} className={`rounded-2xl p-4 ${"recommended" in menu && menu.recommended ? "bg-linen ring-1 ring-blush/60" : "bg-cream"}`}>
-                    <div className="flex items-start justify-between gap-3">
-                      <h4 className="text-sm font-bold leading-6 text-walnut">
-                        {menu.name}
-                        {"recommended" in menu && menu.recommended ? <span className="ml-2 rounded-full bg-blush px-2 py-0.5 text-[11px] font-bold text-white">おすすめ</span> : null}
-                      </h4>
-                      <p className="shrink-0 text-lg font-bold text-cocoa">{menu.price}</p>
-                    </div>
-                    <p className="mt-2 text-sm leading-6 text-cocoa">{menu.detail}</p>
-                    {menu.condition ? <p className="mt-3 rounded-full bg-white px-3 py-2 text-xs font-semibold text-sage">{menu.condition}</p> : null}
-                  </article>
-                ))}
-              </div>
-            </section>
-          ))}
         </div>
       </section>
 
@@ -304,6 +277,38 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* メリットと知っておきたい注意点 */}
+      <section className="section-pad">
+        <SectionHeading
+          eyebrow="Merits / Cautions"
+          title="増毛エクステのメリットと、知っておきたい注意点"
+          lead="良い面だけでなく、続けるうえで知っておきたいことも先にお伝えします。"
+        />
+        <div className="mx-auto grid max-w-6xl gap-6 md:grid-cols-2">
+          <div className="rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft md:p-8">
+            <h3 className="text-lg font-bold text-walnut">メリット</h3>
+            <ul className="mt-4 space-y-3">
+              {merits.map((item) => (
+                <li key={item} className="rounded-2xl bg-cream px-5 py-4 text-[15px] font-bold leading-6 text-cocoa">{item}</li>
+              ))}
+            </ul>
+          </div>
+          <div className="rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft md:p-8">
+            <h3 className="text-lg font-bold text-walnut">知っておきたい注意点</h3>
+            <ul className="mt-4 space-y-3">
+              {cautions.map((item) => (
+                <li key={item} className="rounded-2xl bg-linen/70 px-5 py-4 text-[15px] font-bold leading-6 text-cocoa">{item}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-6 text-cocoa">
+          詳しくは
+          <a href="/blog/merits-demerits" className="mx-1 font-bold text-sage underline underline-offset-4">メリット・デメリットを正直に</a>
+          の記事でも説明しています。
+        </p>
       </section>
 
       {/* 5. メンテナンス料金・年間維持費 */}
@@ -335,6 +340,9 @@ export default function Home() {
           </div>
           <Simulator />
         </div>
+        <div className="mx-auto mt-8 max-w-md">
+          <CTAButtons stacked location="top-simulator" />
+        </div>
       </section>
 
       {/* 6. 口コミ */}
@@ -350,10 +358,23 @@ export default function Home() {
           <p className="mt-3 text-base leading-7 text-cocoa">
             他店から乗り換えた方、長く通ってくださっている方など、実際のご感想は口コミ一覧でご確認いただけます。
           </p>
-          <a href={bookingUrl} data-cta="booking" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-7 text-sm font-bold text-white transition hover:opacity-90">
+          <a href={bookingUrl} data-cta="booking" data-cta-location="top-reviews" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-7 text-sm font-bold text-white transition hover:opacity-90">
             ホットペッパービューティーの口コミを見る
           </a>
         </div>
+        {customerReviews.length > 0 ? (
+          <div className="mx-auto mt-8 grid max-w-6xl gap-4 md:grid-cols-3">
+            {customerReviews.map((review) => (
+              <figure key={review.text} className="rounded-2xl border border-almond bg-white p-6 shadow-sm">
+                <blockquote className="text-[15px] leading-7 text-cocoa">{review.text}</blockquote>
+                <figcaption className="mt-4 text-sm font-bold text-walnut">
+                  {review.person}
+                  <span className="ml-2 rounded-full bg-linen px-3 py-1 text-xs text-cocoa">{review.category}</span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        ) : null}
       </section>
 
       {/* 7. 乗り換え */}
@@ -374,7 +395,7 @@ export default function Home() {
             <a href="/norikae" className="inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-6 text-sm font-bold text-white transition hover:opacity-90">
               乗り換え専用ページを見る
             </a>
-            <a href={lineUrl} data-cta="line" className="inline-flex min-h-12 items-center justify-center rounded-full bg-line px-6 text-sm font-bold text-white transition hover:opacity-90">
+            <a href={lineUrl} data-cta="line" data-cta-location="top-norikae" className="inline-flex min-h-12 items-center justify-center rounded-full bg-line px-6 text-sm font-bold text-white transition hover:opacity-90">
               LINEで無料相談
             </a>
           </div>
@@ -395,7 +416,7 @@ export default function Home() {
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
-            <p className="mt-5 text-sm leading-7 text-cocoa/85">
+            <p className="mt-5 text-sm leading-7 text-cocoa">
               増毛エクステを、特別な美容から、日常の美容へ。必要なときに気軽に通えて、無理なく続けられる専門サロンでありたいと考えています。
             </p>
           </div>
@@ -412,7 +433,7 @@ export default function Home() {
             ))}
           </ul>
           <p className="mt-5 text-sm leading-7 text-cocoa">ご予約はHPBから。HPBで×の日も、LINEで調整できる場合があります。</p>
-          <div className="mt-6"><CTAButtons stacked /></div>
+          <div className="mt-6"><CTAButtons stacked location="top-welcome-back" /></div>
         </div>
       </section>
 
@@ -448,6 +469,29 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="bg-linen/60 px-4 pb-16">
+        <div className="mx-auto max-w-md">
+          <CTAButtons stacked location="top-faq" guide />
+        </div>
+      </div>
+
+      {/* おすすめブログ（FAQの下・店舗情報より上に配置） */}
+      <section className="section-pad bg-white/70">
+        <SectionHeading eyebrow="Blog" title="おすすめ記事" lead="予約前に知っておきたい、料金・本数・乗り換えについての記事です。" />
+        <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-3">
+          {recommendedBlogLinks.map((post) => (
+            <a key={post.href} href={post.href} className="rounded-2xl border border-almond bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-soft">
+              <h3 className="text-lg font-bold text-walnut">{post.title}</h3>
+              <p className="mt-3 text-sm leading-7 text-cocoa">{post.excerpt}</p>
+              <p className="mt-5 text-sm font-bold text-sage">詳しくはこちら</p>
+            </a>
+          ))}
+        </div>
+        <p className="mt-8 text-center">
+          <a href="/blog" className="font-bold text-sage underline underline-offset-4">記事一覧を見る</a>
+        </p>
+      </section>
+
       {/* 11. 店舗情報・アクセス */}
       <section className="section-pad bg-white/65">
         <SectionHeading
@@ -469,7 +513,7 @@ export default function Home() {
           </div>
         </div>
         <div className="mx-auto mt-8 max-w-3xl">
-          <CTAButtons stacked />
+          <CTAButtons stacked location="top-access" />
         </div>
       </section>
 
@@ -487,23 +531,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 13. おすすめブログ */}
-      <section className="section-pad bg-white/70">
-        <SectionHeading eyebrow="Blog" title="おすすめ記事" lead="予約前に知っておきたい、料金・本数・乗り換えについての記事です。" />
-        <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-3">
-          {recommendedBlogLinks.map((post) => (
-            <a key={post.href} href={post.href} className="rounded-2xl border border-almond bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-soft">
-              <h3 className="text-lg font-bold text-walnut">{post.title}</h3>
-              <p className="mt-3 text-sm leading-7 text-cocoa">{post.excerpt}</p>
-              <p className="mt-5 text-sm font-bold text-sage">詳しくはこちら</p>
-            </a>
-          ))}
-        </div>
-        <p className="mt-8 text-center">
-          <a href="/blog" className="font-bold text-sage underline underline-offset-4">記事一覧を見る</a>
-        </p>
-      </section>
-
       {/* 12. 最終CTA */}
       <section className="px-4 pb-20 md:px-6">
         <div className="mx-auto max-w-5xl rounded-[2rem] bg-walnut p-7 text-white shadow-soft md:p-10">
@@ -513,10 +540,10 @@ export default function Home() {
             本数や仕上がりが分からない方も、気になる部分の写真を送っていただければ目安をお返事します。相談だけで終わっても大丈夫です。
           </p>
           <div className="mt-7 grid gap-3 sm:grid-cols-2">
-            <a href={lineUrl} data-cta="line" className="inline-flex min-h-14 items-center justify-center rounded-full bg-line px-6 py-3 text-sm font-bold text-white transition hover:opacity-90">
+            <a href={lineUrl} data-cta="line" data-cta-location="top-final" className="inline-flex min-h-14 items-center justify-center rounded-full bg-line px-6 py-3 text-sm font-bold text-white transition hover:opacity-90">
               LINEで無料相談
             </a>
-            <a href={bookingUrl} data-cta="booking" className="inline-flex min-h-14 items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-bold text-walnut transition hover:bg-linen">
+            <a href={bookingUrl} data-cta="booking" data-cta-location="top-final" className="inline-flex min-h-14 items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-bold text-walnut transition hover:bg-linen">
               空席確認・WEB予約
             </a>
           </div>

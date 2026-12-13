@@ -79,12 +79,16 @@ function LineFirstCtas() {
     <div className="grid gap-3 sm:grid-cols-2">
       <a
         href={lineUrl}
+        data-cta="line"
+        data-cta-location="norikae"
         className="inline-flex min-h-14 items-center justify-center rounded-full bg-line px-6 py-3 text-sm font-bold text-white shadow-soft transition hover:opacity-90 focus:outline-none focus:ring-4 focus:ring-line/30"
       >
         LINEで無料相談する
       </a>
       <a
         href={bookingUrl}
+        data-cta="booking"
+        data-cta-location="norikae"
         className="inline-flex min-h-14 items-center justify-center rounded-full bg-walnut px-6 py-3 text-sm font-bold text-white shadow-soft transition hover:opacity-90 focus:outline-none focus:ring-4 focus:ring-sage/30"
       >
         HPBで乗り換えクーポンを見る

@@ -1263,7 +1263,15 @@ export default async function BlogPost({ params }: BlogPostProps) {
     notFound();
   }
 
-  const relatedPosts = blogLinks.filter((link) => link.href !== `/blog/${slug}`);
+  const prioritySlugs = ["about-zoumou-extension", "price-and-annual-cost", "wakeme", "tsumuji", "maegami", "merits-demerits", "repair", "faq"];
+  const relatedPosts = blogLinks
+    .filter((link) => link.href !== `/blog/${slug}`)
+    .sort((a, b) => {
+      const ai = prioritySlugs.indexOf(a.href.replace("/blog/", ""));
+      const bi = prioritySlugs.indexOf(b.href.replace("/blog/", ""));
+      return (ai === -1 ? 99 : ai) - (bi === -1 ? 99 : bi);
+    })
+    .slice(0, 6);
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -1345,13 +1353,18 @@ export default async function BlogPost({ params }: BlogPostProps) {
             関目高殿駅徒歩1分の増毛エクステサロンsmilyで、気になる部分を相談しながら本数を決められます。
           </p>
           <div className="mt-5 grid gap-3 sm:grid-cols-2">
-            <a href={bookingUrl} className="inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-6 text-sm font-bold text-white">
-              空席確認・予約する
+            <a href={bookingUrl} data-cta="booking" data-cta-location="blog-article" className="inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-6 text-sm font-bold text-white">
+              空席確認・WEB予約
             </a>
-            <a href={lineUrl} className="inline-flex min-h-12 items-center justify-center rounded-full border border-cocoa/25 bg-white px-6 text-sm font-bold text-cocoa">
-              LINEで相談する
+            <a href={lineUrl} data-cta="line" data-cta-location="blog-article" className="inline-flex min-h-12 items-center justify-center rounded-full bg-line px-6 text-sm font-bold text-white">
+              LINEで無料相談
             </a>
           </div>
+          <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-sage">
+            <a href="/price" className="underline underline-offset-4">料金・年間維持費を見る</a>
+            <a href="/cases" className="underline underline-offset-4">施術事例を見る</a>
+            <a href="/norikae" className="underline underline-offset-4">他店からの乗り換え</a>
+          </p>
         </div>
 
         <nav className="mt-8 border-t border-almond pt-6" aria-label="関連記事">

@@ -7,6 +7,7 @@ export function StickyCTA() {
         <a
           href={lineUrl}
           data-cta="line"
+          data-cta-location="sticky"
           className="inline-flex min-h-12 items-center justify-center rounded-full bg-line px-3 text-sm font-bold text-white"
         >
           LINEで無料相談
@@ -14,6 +15,7 @@ export function StickyCTA() {
         <a
           href={bookingUrl}
           data-cta="booking"
+          data-cta-location="sticky"
           className="inline-flex min-h-12 items-center justify-center rounded-full bg-walnut px-3 text-sm font-bold text-white"
         >
           空席確認・WEB予約
