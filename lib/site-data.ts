@@ -470,6 +470,96 @@ export const blogLinks = [
     title: "お酒やタバコは髪に関係する？",
     href: "/blog/ikumo-alcohol-smoking",
     excerpt: "タバコは薄毛との関連を報告した研究があります。お酒は直接の根拠が弱いのが現状。言われていることと根拠を分けて整理します。"
+  },
+  {
+    title: "生え際が気になり始めたら",
+    href: "/blog/ikumo-maegami-first-step",
+    excerpt: "生え際や前髪の変化が気になり始めたときに、慌てず確認したいポイントと受診の目安を整理します。"
+  },
+  {
+    title: "産後の抜け毛はいつまで？",
+    href: "/blog/ikumo-postpartum-hair-loss",
+    excerpt: "産後2〜4か月ごろから増える抜け毛。落ち着くまでの目安と、様子見でいい場合・受診した方がいい場合の境目を整理します。"
+  },
+  {
+    title: "全体的に髪が細くなった気がする",
+    href: "/blog/ikumo-overall-thinner",
+    excerpt: "場所を特定できないのに全体のボリュームが減った気がする。その見え方の正体と、記録の取り方、受診の目安を整理します。"
+  },
+  {
+    title: "円形に抜けたとき、皮膚科では何をする？",
+    href: "/blog/ikumo-alopecia-areata-visit-flow",
+    excerpt: "円形脱毛症かもしれない、と思ったときの受診の流れ。皮膚科での診察の内容と、ガイドラインで推奨される選択肢を整理します。"
+  },
+  {
+    title: "白髪染めと育毛剤は併用できる？",
+    href: "/blog/ikumo-gray-dye-with-ikumozai",
+    excerpt: "白髪染めもしたいし育毛剤も続けたい。併用の考え方と、白髪染めで一番大切なアレルギーの注意を整理します。"
+  },
+  {
+    title: "白髪はなぜ増えるの？",
+    href: "/blog/ikumo-gray-hair-mechanism",
+    excerpt: "白髪は「色が抜けた毛」ではなく「色を持たずに生えてきた毛」。毛根の色素細胞で起きていることを、研究をもとにやさしく整理します。"
+  },
+  {
+    title: "頭皮のかゆみ・赤みが続くとき",
+    href: "/blog/ikumo-scalp-itch-redness",
+    excerpt: "かゆみや赤みが続く頭皮は、ケアの頑張りどころを間違えやすい状態。様子見していい目安と、皮膚科へ行く境目を整理します。"
+  },
+  {
+    title: "分け目が広がって見えるのはなぜ？",
+    href: "/blog/ikumo-wakeme-why-widen",
+    excerpt: "分け目が広がって見える理由はひとつではありません。髪の細さ・分け目の付け方・光の当たり方など、見え方の要因を整理します。"
+  },
+  {
+    title: "つむじの渦と薄くなってきたつむじの違い",
+    href: "/blog/ikumo-tsumuji-whorl-or-thin",
+    excerpt: "つむじはもともと地肌が見えやすい場所。生まれつきの渦の見え方と、量の変化による見え方を分けるポイントを整理します。"
+  },
+  {
+    title: "秋は抜け毛が増える？",
+    href: "/blog/ikumo-myth-autumn-shedding",
+    excerpt: "「秋は抜け毛が増える」と言われますが、研究では何が分かっているのか。季節と抜け毛の関係を、結論から正直にお話しします。"
+  },
+  {
+    title: "育毛剤の保管・使用期限と、合わなかったとき",
+    href: "/blog/ikumo-storage-expiry",
+    excerpt: "育毛剤はどこに置くのが正解？使用期限はどこを見る？合わなかったときのやめ方まで、添付文書をもとに整理します。"
+  },
+  {
+    title: "ミノキシジルって何？女性向けの基礎知識",
+    href: "/blog/ikumo-minoxidil-women",
+    excerpt: "育毛剤と発毛剤は別物です。その違いを作っている成分ミノキシジルについて、ガイドラインと添付文書の範囲で整理します。"
+  },
+  {
+    title: "初期脱毛って何？発毛剤を始めたら抜け毛が増えた",
+    href: "/blog/ikumo-initial-shedding",
+    excerpt: "発毛剤を使い始めて抜け毛が増えると不安になります。初期脱毛の仕組みと目安、自己判断で続けない方がいいケースを整理します。"
+  },
+  {
+    title: "きつく結ぶ髪型と牽引性脱毛症",
+    href: "/blog/ikumo-traction-alopecia",
+    excerpt: "ポニーテールやお団子を毎日きつく結ぶ習慣が、生え際に負担をかけることがあります。牽引性脱毛症の仕組みと、結び方の見直しを整理します。"
+  },
+  {
+    title: "更年期ごろから髪が変わるのはなぜ？",
+    href: "/blog/ikumo-menopause-hair",
+    excerpt: "40代後半から50代、髪のボリュームや質の変化を感じる方が増えます。更年期と髪の関係について、言えること・言えないことを整理します。"
+  },
+  {
+    title: "頭皮も日焼けします。分け目の紫外線対策",
+    href: "/blog/ikumo-scalp-uv",
+    excerpt: "頭皮は体の中で一番太陽に近い場所。分け目やつむじの日焼け対策と、紫外線と薄毛の関係で言えること・言えないことを整理します。"
+  },
+  {
+    title: "髪の生え変わり（毛周期）と抜ける本数の目安",
+    href: "/blog/ikumo-hair-cycle",
+    excerpt: "髪は毎日少しずつ生え変わっています。毛周期の仕組みと、1日に抜ける本数の目安を知ると、抜け毛への不安が整理できます。"
+  },
+  {
+    title: "女性の薄毛は男性のAGAと何が違う？",
+    href: "/blog/ikumo-female-pattern-basics",
+    excerpt: "女性の薄毛（女性型脱毛症）は、男性のAGAとは進み方も対応も違います。ガイドラインの整理をもとに、違いをまとめます。"
   }
 ];
 
@@ -663,6 +753,59 @@ export type AmazonProduct = {
 
 // 商品情報はメーカー公式／PMDAで確認した効能・効果の原文の範囲のみ（検証：2026-12-13、メモ43）
 export const amazonProductsBySlug: Record<string, AmazonProduct[]> = {
+  "ikumo-storage-expiry": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    },
+    {
+      name: "スカルプD 薬用育毛スカルプトニック 180mL",
+      maker: "アンファー株式会社",
+      category: "医薬部外品",
+      efficacy: "発毛促進、毛生促進、育毛、養毛、脱毛の予防、薄毛、ふけ、かゆみ、病後・産後の脱毛",
+      price: "¥3,800（税込）",
+      priceDate: "2026-12-13",
+      asin: "B0BDRRQFW7"
+    }
+  ],
+  "ikumo-scalp-itch-redness": [
+    {
+      name: "コラージュフルフルネクスト シャンプー うるおいなめらかタイプ 400mL",
+      maker: "持田ヘルスケア株式会社",
+      category: "医薬部外品（薬用シャンプー）",
+      efficacy: "フケ・かゆみを防ぐ。毛髪・頭皮を清浄にする。毛髪・頭皮をすこやかに保つ。毛髪・頭皮の汗臭を防ぐ",
+      price: "¥2,713（税込）",
+      priceDate: "2026-12-11",
+      asin: "B002TEZ8U2"
+    }
+  ],
+  "ikumo-menopause-hair": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    }
+  ],
+  "ikumo-female-pattern-basics": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    }
+  ],
   "ikumo-how-to-apply": [
     {
       name: "チャップアップ 育毛ローション 120mL",
@@ -794,7 +937,7 @@ export const symptomHubs: SymptomHub[] = [
       "増毛エクステは治療ではなく、自毛に人工毛を結んで見た目を整える美容メニューです。分け目の目安は800本です。",
     visit:
       "急に分け目が広がった、抜け毛が急に増えた、かゆみ・赤みがある場合は、まず皮膚科等の専門機関へご相談ください。",
-    articleSlugs: ["wakeme", "ikumo-wakeme-while-care", "ikumo-thin-look-arrange"]
+    articleSlugs: ["wakeme", "ikumo-wakeme-while-care", "ikumo-thin-look-arrange", "ikumo-wakeme-why-widen"]
   },
   {
     slug: "tsumuji",
@@ -807,7 +950,7 @@ export const symptomHubs: SymptomHub[] = [
       "まず写真で記録して変化を見ること。状態が気になる場合は皮膚科で確認を。見た目は増毛エクステで整える選択肢もあります。",
     salon: "つむじの目安は800〜1,200本です。治療ではなく見た目を整える美容メニューです。",
     visit: "短期間で明らかに広がった、円形に抜けた部分がある場合は皮膚科へご相談ください。",
-    articleSlugs: ["tsumuji", "ikumo-tsumuji-first-step", "ikumo-thin-look-arrange"]
+    articleSlugs: ["tsumuji", "ikumo-tsumuji-first-step", "ikumo-thin-look-arrange", "ikumo-tsumuji-whorl-or-thin"]
   },
   {
     slug: "maegami",
@@ -819,7 +962,7 @@ export const symptomHubs: SymptomHub[] = [
     options: "乾かし方・分け目の工夫があります。状態の確認は皮膚科へ。見た目は増毛エクステで整える選択肢もあります。",
     salon: "前髪の目安は400〜800本です。治療ではなく見た目を整える美容メニューです。",
     visit: "生え際が急に後退した気がする、抜け毛が急増した場合は皮膚科へご相談ください。",
-    articleSlugs: ["maegami"]
+    articleSlugs: ["maegami", "ikumo-maegami-first-step", "ikumo-traction-alopecia"]
   },
   {
     slug: "overall",
@@ -832,7 +975,7 @@ export const symptomHubs: SymptomHub[] = [
       "写真で記録して変化を比べること。気になる場合は皮膚科で相談を。毎朝の整え方と、増毛エクステで整える方法を比べて選ぶこともできます。",
     salon: "気になる部分を中心に本数を相談できます。治療ではなく見た目を整える美容メニューです。",
     visit: "数か月で明らかに変わった、抜け毛が急に増えた場合は皮膚科へご相談ください。",
-    articleSlugs: ["ikumo-thin-look-arrange", "ikumo-myth-cut-thicker", "ikumo-women-men-products"]
+    articleSlugs: ["ikumo-thin-look-arrange", "ikumo-myth-cut-thicker", "ikumo-women-men-products", "ikumo-postpartum-hair-loss", "ikumo-overall-thinner", "ikumo-menopause-hair", "ikumo-female-pattern-basics"]
   },
   {
     slug: "nukege",
@@ -854,7 +997,12 @@ export const symptomHubs: SymptomHub[] = [
       "ikumo-myth-supplement",
       "ikumo-myth-zinc",
       "ikumo-myth-hat",
-      "ikumo-alcohol-smoking"
+      "ikumo-alcohol-smoking",
+      "ikumo-postpartum-hair-loss",
+      "ikumo-myth-autumn-shedding",
+      "ikumo-minoxidil-women",
+      "ikumo-initial-shedding",
+      "ikumo-hair-cycle"
     ]
   },
   {
@@ -877,7 +1025,9 @@ export const symptomHubs: SymptomHub[] = [
       "ikumo-dandruff-types",
       "ikumo-scalp-dry-winter",
       "ikumo-myth-scalp-lotion",
-      "ikumo-scalp-washing-dry"
+      "ikumo-scalp-washing-dry",
+      "ikumo-scalp-itch-redness",
+      "ikumo-scalp-uv"
     ]
   },
   {
@@ -890,7 +1040,7 @@ export const symptomHubs: SymptomHub[] = [
       "気になる白髪は根元から切る方法があります。染める場合は頭皮の状態に注意を。白髪まわりのボリューム感は、見た目として整える方法があります。",
     salon: "増毛エクステは髪を黒くするものではありません。ボリューム感を整える美容メニューです。",
     visit: "若いうちから急に白髪が増えた等、気になる変化がある場合は医療機関へご相談ください。",
-    articleSlugs: ["ikumo-myth-kurogoma", "ikumo-myth-gray-hair-pluck"]
+    articleSlugs: ["ikumo-myth-kurogoma", "ikumo-myth-gray-hair-pluck", "ikumo-gray-dye-with-ikumozai", "ikumo-gray-hair-mechanism"]
   },
   {
     slug: "enkei",
@@ -904,6 +1054,6 @@ export const symptomHubs: SymptomHub[] = [
     salon:
       "増毛エクステは自毛に結ぶ施術のため、状態によってはご案内できない場合があります。見た目の相談はLINEでできますが、治療の代わりにはなりません。",
     visit: "円形に抜けたことに気づいた時点で、まず皮膚科へご相談ください。",
-    articleSlugs: ["ikumo-alopecia-areata-first"]
+    articleSlugs: ["ikumo-alopecia-areata-first", "ikumo-alopecia-areata-visit-flow"]
   }
 ];
