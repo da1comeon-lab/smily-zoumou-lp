@@ -197,7 +197,7 @@ export default function Home() {
             <article key={item.title} className="overflow-hidden rounded-none bg-white shadow-sm sm:rounded-2xl">
               <div className="bg-cream p-0 sm:p-2 md:p-3">
                 <div className="overflow-hidden rounded-none sm:rounded-xl">
-                  <img src={item.imageSrc} alt={item.imageAlt} loading="lazy" className="block h-auto w-full" />
+                  <img src={item.imageSrc} alt={item.imageAlt} loading="lazy" width={1455} height={740} className="block aspect-[1455/740] h-auto w-full" />
                 </div>
               </div>
               <div className="p-5">
