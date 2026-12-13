@@ -733,8 +733,8 @@ export const repairPrices = [
 // アフィリエイトリンクはこの定数1か所で管理する。発行リンクを取得したら値だけ差し替える。
 export const bihadadoUrl = "https://bihadado.tokyo/";
 
-// AmazonアソシエイトのID（tag）。未取得のため空。取得後に値を入れると全商品リンクへ自動で付加される。
-export const amazonAssociateTag = "";
+// AmazonアソシエイトのID（tag）。2026-12-13取得。全商品リンクへ自動で付加される。
+export const amazonAssociateTag = "smilyzoumou-22";
 
 export function amazonProductUrl(asin: string) {
   const base = `https://www.amazon.co.jp/dp/${asin}`;
