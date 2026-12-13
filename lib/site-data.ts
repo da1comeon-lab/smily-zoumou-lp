@@ -638,3 +638,272 @@ export const repairPrices = [
   { name: "リペア 1時間", price: 4000 },
   { name: "リペア 2時間", price: 8000 }
 ];
+
+// ===== 育毛wiki（症状別ハブ） =====
+// アフィリエイトリンクはこの定数1か所で管理する。発行リンクを取得したら値だけ差し替える。
+export const bihadadoUrl = "https://bihadado.tokyo/";
+
+// AmazonアソシエイトのID（tag）。未取得のため空。取得後に値を入れると全商品リンクへ自動で付加される。
+export const amazonAssociateTag = "";
+
+export function amazonProductUrl(asin: string) {
+  const base = `https://www.amazon.co.jp/dp/${asin}`;
+  return amazonAssociateTag ? `${base}?tag=${amazonAssociateTag}` : base;
+}
+
+export type AmazonProduct = {
+  name: string;
+  maker: string;
+  category: string;
+  efficacy: string;
+  price: string;
+  priceDate: string;
+  asin: string;
+};
+
+// 商品情報はメーカー公式／PMDAで確認した効能・効果の原文の範囲のみ（検証：2026-12-13、メモ43）
+export const amazonProductsBySlug: Record<string, AmazonProduct[]> = {
+  "ikumo-how-to-apply": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    },
+    {
+      name: "スカルプD 薬用育毛スカルプトニック 180mL",
+      maker: "アンファー株式会社",
+      category: "医薬部外品",
+      efficacy: "発毛促進、毛生促進、育毛、養毛、脱毛の予防、薄毛、ふけ、かゆみ、病後・産後の脱毛",
+      price: "¥3,800（税込）",
+      priceDate: "2026-12-13",
+      asin: "B0BDRRQFW7"
+    }
+  ],
+  "ikumo-effect-period": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    },
+    {
+      name: "スカルプD 薬用育毛スカルプトニック 180mL",
+      maker: "アンファー株式会社",
+      category: "医薬部外品",
+      efficacy: "発毛促進、毛生促進、育毛、養毛、脱毛の予防、薄毛、ふけ、かゆみ、病後・産後の脱毛",
+      price: "¥3,800（税込）",
+      priceDate: "2026-12-13",
+      asin: "B0BDRRQFW7"
+    }
+  ],
+  "ikumo-women-men-products": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    }
+  ],
+  "ikumo-shampoo-role": [
+    {
+      name: "コラージュフルフルネクスト シャンプー うるおいなめらかタイプ 400mL",
+      maker: "持田ヘルスケア株式会社",
+      category: "医薬部外品（薬用シャンプー）",
+      efficacy: "フケ・かゆみを防ぐ。毛髪・頭皮を清浄にする。毛髪・頭皮をすこやかに保つ。毛髪・頭皮の汗臭を防ぐ",
+      price: "¥2,713（税込）",
+      priceDate: "2026-12-11",
+      asin: "B002TEZ8U2"
+    }
+  ],
+  "ikumo-dandruff-types": [
+    {
+      name: "コラージュフルフルネクスト シャンプー うるおいなめらかタイプ 400mL",
+      maker: "持田ヘルスケア株式会社",
+      category: "医薬部外品（薬用シャンプー）",
+      efficacy: "フケ・かゆみを防ぐ。毛髪・頭皮を清浄にする。毛髪・頭皮をすこやかに保つ。毛髪・頭皮の汗臭を防ぐ",
+      price: "¥2,713（税込）",
+      priceDate: "2026-12-11",
+      asin: "B002TEZ8U2"
+    }
+  ],
+  "ikumo-scalp-dry": [
+    {
+      name: "コラージュフルフルネクスト シャンプー うるおいなめらかタイプ 400mL",
+      maker: "持田ヘルスケア株式会社",
+      category: "医薬部外品（薬用シャンプー）",
+      efficacy: "フケ・かゆみを防ぐ。毛髪・頭皮を清浄にする。毛髪・頭皮をすこやかに保つ。毛髪・頭皮の汗臭を防ぐ",
+      price: "¥2,713（税込）",
+      priceDate: "2026-12-11",
+      asin: "B002TEZ8U2"
+    }
+  ],
+  "ikumo-scalp-washing-dry": [
+    {
+      name: "コラージュフルフルネクスト シャンプー うるおいなめらかタイプ 400mL",
+      maker: "持田ヘルスケア株式会社",
+      category: "医薬部外品（薬用シャンプー）",
+      efficacy: "フケ・かゆみを防ぐ。毛髪・頭皮を清浄にする。毛髪・頭皮をすこやかに保つ。毛髪・頭皮の汗臭を防ぐ",
+      price: "¥2,713（税込）",
+      priceDate: "2026-12-11",
+      asin: "B002TEZ8U2"
+    }
+  ]
+};
+
+// 東京美肌堂ボックスを置く記事（頭皮・肌系のみ。AGA・育毛の記事には置かない）
+export const bihadadoSlugs = [
+  "ikumo-scalp-dry",
+  "ikumo-dandruff-types",
+  "ikumo-scalp-dry-winter",
+  "ikumo-scalp-washing-dry",
+  "ikumo-myth-scalp-lotion"
+];
+
+export type SymptomHub = {
+  slug: string;
+  name: string;
+  intro: string;
+  consider: string;
+  options: string;
+  salon: string;
+  visit: string;
+  articleSlugs: string[];
+};
+
+export const symptomHubs: SymptomHub[] = [
+  {
+    slug: "wakeme",
+    name: "分け目",
+    intro:
+      "分け目が広がって見える、地肌が透ける。鏡を見るたびに気になるけれど、何から調べればいいか分からない。そんな方のための入口です。",
+    consider:
+      "分け目の見え方は、髪の量だけでなく、髪の細さ・分け目の付け方・光の当たり方でも変わります。女性の場合は加齢やホルモンの変化などと関係すると言われることもありますが、原因をこのページで特定はできません。",
+    options:
+      "分け方を少しずらす、根元を起こす乾かし方などの見え方の工夫があります。気になる状態が続く場合は皮膚科で相談を。見た目を今整えたい場合は、増毛エクステという選択肢もあります。",
+    salon:
+      "増毛エクステは治療ではなく、自毛に人工毛を結んで見た目を整える美容メニューです。分け目の目安は800本です。",
+    visit:
+      "急に分け目が広がった、抜け毛が急に増えた、かゆみ・赤みがある場合は、まず皮膚科等の専門機関へご相談ください。",
+    articleSlugs: ["wakeme", "ikumo-wakeme-while-care", "ikumo-thin-look-arrange"]
+  },
+  {
+    slug: "tsumuji",
+    name: "つむじ・頭頂部",
+    intro:
+      "自分では見えにくいのに、人からは見えている気がする。つむじの透け感は、気になり始めるとずっと気になります。",
+    consider:
+      "つむじはもともと渦の中心で髪が薄く見えやすい場所です。渦の形による見え方と、量の変化による見え方は別で、このページでは見分けはつけません。",
+    options:
+      "まず写真で記録して変化を見ること。状態が気になる場合は皮膚科で確認を。見た目は増毛エクステで整える選択肢もあります。",
+    salon: "つむじの目安は800〜1,200本です。治療ではなく見た目を整える美容メニューです。",
+    visit: "短期間で明らかに広がった、円形に抜けた部分がある場合は皮膚科へご相談ください。",
+    articleSlugs: ["tsumuji", "ikumo-tsumuji-first-step", "ikumo-thin-look-arrange"]
+  },
+  {
+    slug: "maegami",
+    name: "前髪・生え際",
+    intro:
+      "前髪が割れる、透ける、生え際が気になる。前髪は顔の印象に直結するので、小さな変化でも気になりますよね。",
+    consider:
+      "前髪の割れやすさは、髪質・生え方・スタイリングでも変わります。生え際の変化が気になる場合も、原因はさまざまで、ここでは特定しません。",
+    options: "乾かし方・分け目の工夫があります。状態の確認は皮膚科へ。見た目は増毛エクステで整える選択肢もあります。",
+    salon: "前髪の目安は400〜800本です。治療ではなく見た目を整える美容メニューです。",
+    visit: "生え際が急に後退した気がする、抜け毛が急増した場合は皮膚科へご相談ください。",
+    articleSlugs: ["maegami"]
+  },
+  {
+    slug: "overall",
+    name: "全体的に薄く見える",
+    intro:
+      "特定の場所ではなく、全体のボリュームが減った気がする、地肌が全体に透ける気がする。そんな「なんとなく」の変化の入口です。",
+    consider:
+      "全体の見え方は、髪の細さ・量・ヘアスタイルで変わります。女性では全体に薄く見えるタイプの脱毛症もあるとされますが、診断は医療機関の領域です。",
+    options:
+      "写真で記録して変化を比べること。気になる場合は皮膚科で相談を。毎朝の整え方と、増毛エクステで整える方法を比べて選ぶこともできます。",
+    salon: "気になる部分を中心に本数を相談できます。治療ではなく見た目を整える美容メニューです。",
+    visit: "数か月で明らかに変わった、抜け毛が急に増えた場合は皮膚科へご相談ください。",
+    articleSlugs: ["ikumo-thin-look-arrange", "ikumo-myth-cut-thicker", "ikumo-women-men-products"]
+  },
+  {
+    slug: "nukege",
+    name: "抜け毛が気になる・AGA",
+    intro:
+      "抜け毛が増えた気がする、AGAという言葉が気になる、育毛を始めるべきか迷っている。情報が一番多くて、一番迷いやすい入口です。",
+    consider:
+      "髪には生え変わりの周期があり、1日に抜ける本数には目安があります。抜け毛の原因は一つではなく、種類によって対応が違うため、気になる場合は医療機関で確認するのが順番です。",
+    options:
+      "市販の育毛剤・発毛剤は区分（医薬部外品／医薬品）が違うこと。治療は医療機関の領域であること。根拠の確認されていない方法にはお金をかけないこと。当店は診断・治療はしません。",
+    salon:
+      "育毛や治療を続ける間も含め、「今の見た目」は増毛エクステで整えられます。治療の代わりではありません。",
+    visit: "急な抜け毛、円形に抜けた、かゆみ・炎症がある場合は、まず皮膚科へご相談ください。",
+    articleSlugs: [
+      "ikumo-aga-and-ikumozai",
+      "ikumo-salon-or-clinic",
+      "ikumo-sleep-food-habit",
+      "ikumo-myth-wakame",
+      "ikumo-myth-supplement",
+      "ikumo-myth-zinc",
+      "ikumo-myth-hat",
+      "ikumo-alcohol-smoking"
+    ]
+  },
+  {
+    slug: "scalp",
+    name: "フケ・かゆみ・乾燥",
+    intro:
+      "フケが出る、頭皮がかゆい、乾燥してカサカサする。頭皮のトラブルは、洗い方の見直しで変わることもあれば、受診が必要なこともあります。",
+    consider:
+      "フケには乾燥による細かいものと、皮脂と関係するベタつくものがあると言われます。かゆみや赤みが続く場合は、自己判断でケアを続けない方が安全です。",
+    options:
+      "洗い方・お湯の温度・洗う回数の見直し。保湿は「頭皮をすこやかに保つ」範囲のケアとして考えること。シャンプーで髪は生えません（役割は洗うことです）。",
+    salon:
+      "頭皮の状態によっては施術を先延ばしにすることもあります。状態が落ち着いている部分の見た目は、増毛エクステで整えられます。",
+    visit: "かゆみ・赤み・湿疹が続く、フケが急に増えた場合は皮膚科へご相談ください。",
+    articleSlugs: [
+      "ikumo-shampoo-role",
+      "ikumo-myth-scalp-massage",
+      "ikumo-myth-daily-shampoo",
+      "ikumo-scalp-dry",
+      "ikumo-dandruff-types",
+      "ikumo-scalp-dry-winter",
+      "ikumo-myth-scalp-lotion",
+      "ikumo-scalp-washing-dry"
+    ]
+  },
+  {
+    slug: "shiraga",
+    name: "白髪",
+    intro: "白髪が増えてきた、白髪と薄毛は関係あるの？という疑問の入口です。",
+    consider:
+      "髪の色は毛根の色素細胞が作るメラニンによるもので、食べ物で黒く戻るという根拠は確認されていません。白髪を抜いても増えませんが、抜くこと自体が毛根によくないとされます。",
+    options:
+      "気になる白髪は根元から切る方法があります。染める場合は頭皮の状態に注意を。白髪まわりのボリューム感は、見た目として整える方法があります。",
+    salon: "増毛エクステは髪を黒くするものではありません。ボリューム感を整える美容メニューです。",
+    visit: "若いうちから急に白髪が増えた等、気になる変化がある場合は医療機関へご相談ください。",
+    articleSlugs: ["ikumo-myth-kurogoma", "ikumo-myth-gray-hair-pluck"]
+  },
+  {
+    slug: "enkei",
+    name: "円形に抜けた",
+    intro:
+      "ある日、円形に抜けていることに気づく。その驚きと不安は大きいと思います。このページは、まず何をするかの入口です。",
+    consider:
+      "円形脱毛症には専用の診療ガイドライン（2024年版）があり、市販の育毛剤はその治療薬ではありません。原因や経過は人によって違います。",
+    options:
+      "まず皮膚科を受診すること。回復を待つ間の見た目については、ガイドラインでもウィッグが選択肢として挙げられています。",
+    salon:
+      "増毛エクステは自毛に結ぶ施術のため、状態によってはご案内できない場合があります。見た目の相談はLINEでできますが、治療の代わりにはなりません。",
+    visit: "円形に抜けたことに気づいた時点で、まず皮膚科へご相談ください。",
+    articleSlugs: ["ikumo-alopecia-areata-first"]
+  }
+];

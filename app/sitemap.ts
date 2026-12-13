@@ -46,7 +46,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/ikumo-color-perm-order", priority: 0.7 },
     { path: "/blog/ikumo-women-men-products", priority: 0.7 },
     { path: "/blog/ikumo-alopecia-areata-first", priority: 0.7 },
-    { path: "/blog/ikumo-alcohol-smoking", priority: 0.7 }
+    { path: "/blog/ikumo-alcohol-smoking", priority: 0.7 },
+    { path: "/blog/symptom", priority: 0.75 },
+    { path: "/blog/symptom/wakeme", priority: 0.7 },
+    { path: "/blog/symptom/tsumuji", priority: 0.7 },
+    { path: "/blog/symptom/maegami", priority: 0.7 },
+    { path: "/blog/symptom/overall", priority: 0.7 },
+    { path: "/blog/symptom/nukege", priority: 0.7 },
+    { path: "/blog/symptom/scalp", priority: 0.7 },
+    { path: "/blog/symptom/shiraga", priority: 0.7 },
+    { path: "/blog/symptom/enkei", priority: 0.7 }
   ];
 
   return paths.map((item) => ({

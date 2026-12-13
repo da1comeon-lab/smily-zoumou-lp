@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { AmazonBoxes, BihadadoBoxForSlug } from "@/components/affiliate-boxes";
 import { bookingUrl, blogLinks, lineUrl } from "@/lib/site-data";
 import { siteUrl } from "@/lib/site-url";
 
@@ -1765,6 +1766,9 @@ export default async function BlogPost({ params }: BlogPostProps) {
             </section>
           ))}
         </div>
+
+        <AmazonBoxes slug={slug} />
+        <BihadadoBoxForSlug slug={slug} />
 
         {"sources" in post && post.sources ? (
           <div className="mt-10 border-t border-almond pt-5">

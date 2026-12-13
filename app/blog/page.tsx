@@ -23,6 +23,12 @@ export default function BlogIndex() {
         <p className="mt-4 max-w-3xl text-sm leading-7 text-cocoa md:text-base">
           大阪で増毛エクステを検討している方に向けて、初めての相談前に知っておきたい仕組み・本数・リペアの内容をまとめています。
         </p>
+        <a href="/blog/symptom" className="mt-8 block rounded-2xl border border-almond bg-white p-6 shadow-sm">
+          <h2 className="text-lg font-bold">症状から探す（育毛wiki）</h2>
+          <p className="mt-3 text-sm leading-7 text-cocoa">
+            分け目・つむじ・前髪・抜け毛・フケや乾燥など、気になる症状ごとに「考えられること」「根拠のある選択肢」「受診の目安」をまとめました。
+          </p>
+        </a>
         <div className="mt-8 grid gap-4 md:grid-cols-3">
           {blogLinks.map((post) => (
             <a key={post.href} href={post.href} className="rounded-2xl border border-almond bg-white p-6 shadow-sm">
