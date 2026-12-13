@@ -1,7 +1,8 @@
 import { bookingUrl } from "@/lib/site-data";
 
-// 全ページ共通ヘッダー。主要導線（事例・料金・乗り換え・ブログ）へ1タップで移動できる。
+// 全ページ共通ヘッダー。主要導線（事例・料金・乗り換え・ブログ・髪のお悩みガイド）へ1タップで移動できる。
 // モバイルではロゴ＋ブログ＋予約ボタンを1行に収めるため、折り返し禁止＋サイズを詰めている。
+// 「髪のお悩みガイド」はモバイルでは1行目に収まらないため、2段目のサブナビに配置する（sm以上はブログの横）。
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-almond/60 bg-cream/95 backdrop-blur">
@@ -9,7 +10,7 @@ export function SiteHeader() {
         <a href="/" className="whitespace-nowrap font-serif text-sm font-semibold tracking-wide text-walnut sm:text-base md:text-lg">
           増毛エクステサロン<span className="ml-1 text-sage">smily</span>
         </a>
-        <nav className="flex items-center gap-2.5 text-[13px] font-bold text-cocoa sm:gap-4 sm:text-sm md:gap-7" aria-label="主要メニュー">
+        <nav className="flex items-center gap-2 text-[13px] font-bold text-cocoa sm:gap-3 sm:text-sm md:gap-7" aria-label="主要メニュー">
           <a href="/cases" className="hidden whitespace-nowrap transition hover:text-walnut sm:inline">
             施術事例
           </a>
@@ -21,6 +22,9 @@ export function SiteHeader() {
           </a>
           <a href="/blog" className="inline-flex min-h-11 items-center whitespace-nowrap transition hover:text-walnut" data-nav="blog">
             ブログ
+          </a>
+          <a href="/blog/symptom" className="hidden whitespace-nowrap transition hover:text-walnut sm:inline" data-nav="hair-guide">
+            髪のお悩みガイド
           </a>
           <a
             href={bookingUrl}
@@ -43,6 +47,9 @@ export function SiteHeader() {
           </a>
           <a href="/norikae" className="inline-flex min-h-9 items-center whitespace-nowrap transition hover:text-walnut">
             乗り換え
+          </a>
+          <a href="/blog/symptom" className="inline-flex min-h-9 items-center whitespace-nowrap text-sage underline decoration-sage/50 underline-offset-4 transition hover:text-walnut" data-nav="hair-guide-mobile">
+            髪のお悩みガイド
           </a>
         </div>
       </nav>

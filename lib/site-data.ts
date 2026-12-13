@@ -729,7 +729,7 @@ export const repairPrices = [
   { name: "リペア 2時間", price: 8000 }
 ];
 
-// ===== 育毛wiki（症状別ハブ） =====
+// ===== 髪のお悩みガイド（症状別ハブ） =====
 // アフィリエイトリンクはこの定数1か所で管理する。発行リンクを取得したら値だけ差し替える。
 export const bihadadoUrl = "https://bihadado.tokyo/";
 
@@ -915,6 +915,9 @@ export const bihadadoSlugs = [
 export type SymptomHub = {
   slug: string;
   name: string;
+  forWhom: string;
+  accent: string;
+  tint: string;
   intro: string;
   consider: string;
   options: string;
@@ -927,6 +930,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "wakeme",
     name: "分け目",
+    forWhom: "分け目が広がって見える・地肌が透ける方に",
+    accent: "#a98a68",
+    tint: "#f7f1e6",
     intro:
       "分け目が広がって見える、地肌が透ける。鏡を見るたびに気になるけれど、何から調べればいいか分からない。そんな方のための入口です。",
     consider:
@@ -942,6 +948,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "tsumuji",
     name: "つむじ・頭頂部",
+    forWhom: "つむじの透け感が気になり始めた方に",
+    accent: "#7d8471",
+    tint: "#eff1e9",
     intro:
       "自分では見えにくいのに、人からは見えている気がする。つむじの透け感は、気になり始めるとずっと気になります。",
     consider:
@@ -955,6 +964,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "maegami",
     name: "前髪・生え際",
+    forWhom: "前髪が割れる・透ける、生え際が気になる方に",
+    accent: "#b08a72",
+    tint: "#f8f0e9",
     intro:
       "前髪が割れる、透ける、生え際が気になる。前髪は顔の印象に直結するので、小さな変化でも気になりますよね。",
     consider:
@@ -967,6 +979,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "overall",
     name: "全体的に薄く見える",
+    forWhom: "全体のボリュームが減った気がする方に",
+    accent: "#8a7f6d",
+    tint: "#f2efe8",
     intro:
       "特定の場所ではなく、全体のボリュームが減った気がする、地肌が全体に透ける気がする。そんな「なんとなく」の変化の入口です。",
     consider:
@@ -980,6 +995,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "nukege",
     name: "抜け毛が気になる・AGA",
+    forWhom: "抜け毛が増えた気がする・AGAという言葉が気になる方に",
+    accent: "#75808a",
+    tint: "#eef1f2",
     intro:
       "抜け毛が増えた気がする、AGAという言葉が気になる、育毛を始めるべきか迷っている。情報が一番多くて、一番迷いやすい入口です。",
     consider:
@@ -1008,6 +1026,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "scalp",
     name: "フケ・かゆみ・乾燥",
+    forWhom: "フケ・かゆみ・乾燥など、頭皮の状態が気になる方に",
+    accent: "#6f8f88",
+    tint: "#ecf2f0",
     intro:
       "フケが出る、頭皮がかゆい、乾燥してカサカサする。頭皮のトラブルは、洗い方の見直しで変わることもあれば、受診が必要なこともあります。",
     consider:
@@ -1033,6 +1054,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "shiraga",
     name: "白髪",
+    forWhom: "白髪が増えてきた・白髪と薄毛の関係が気になる方に",
+    accent: "#98919e",
+    tint: "#f1eff3",
     intro: "白髪が増えてきた、白髪と薄毛は関係あるの？という疑問の入口です。",
     consider:
       "髪の色は毛根の色素細胞が作るメラニンによるもので、食べ物で黒く戻るという根拠は確認されていません。白髪を抜いても増えませんが、抜くこと自体が毛根によくないとされます。",
@@ -1045,6 +1069,9 @@ export const symptomHubs: SymptomHub[] = [
   {
     slug: "enkei",
     name: "円形に抜けた",
+    forWhom: "円形に抜けていることに気づいた方に",
+    accent: "#a3746e",
+    tint: "#f7efec",
     intro:
       "ある日、円形に抜けていることに気づく。その驚きと不安は大きいと思います。このページは、まず何をするかの入口です。",
     consider:

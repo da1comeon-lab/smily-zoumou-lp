@@ -24,7 +24,7 @@ export default function BlogIndex() {
           大阪で増毛エクステを検討している方に向けて、初めての相談前に知っておきたい仕組み・本数・リペアの内容をまとめています。
         </p>
         <a href="/blog/symptom" className="mt-8 block rounded-2xl border border-almond bg-white p-6 shadow-sm">
-          <h2 className="text-lg font-bold">症状から探す（育毛wiki）</h2>
+          <h2 className="text-lg font-bold">髪のお悩みガイド｜気になる症状から探す</h2>
           <p className="mt-3 text-sm leading-7 text-cocoa">
             分け目・つむじ・前髪・抜け毛・フケや乾燥など、気になる症状ごとに「考えられること」「根拠のある選択肢」「受診の目安」をまとめました。
           </p>
