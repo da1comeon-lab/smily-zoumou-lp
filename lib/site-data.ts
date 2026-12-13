@@ -420,6 +420,56 @@ export const blogLinks = [
     title: "毎日シャンプーすると抜ける？",
     href: "/blog/ikumo-myth-daily-shampoo",
     excerpt: "洗うときに目立つ抜け毛の正体と、洗髪頻度の考え方を整理します。"
+  },
+  {
+    title: "頭皮が乾燥するとどうなる？",
+    href: "/blog/ikumo-scalp-dry",
+    excerpt: "頭皮の乾燥で起こりやすいかゆみやフケと、まず見直したい洗い方・保湿のことを整理します。"
+  },
+  {
+    title: "フケが多いのは乾燥のせい？",
+    href: "/blog/ikumo-dandruff-types",
+    excerpt: "乾燥で出るフケと、皮脂が関係するフケ。一般的な違いの目安と、皮膚科へ行く目安を整理します。"
+  },
+  {
+    title: "冬に頭皮が乾燥しやすい理由",
+    href: "/blog/ikumo-scalp-dry-winter",
+    excerpt: "冬に頭皮がカサつく理由と、洗い方・お湯・暖房など、今日からできる乾燥対策を整理します。"
+  },
+  {
+    title: "頭皮の保湿ローションで髪は生える？",
+    href: "/blog/ikumo-myth-scalp-lotion",
+    excerpt: "保湿ローションの役割は、頭皮にうるおいを与えてすこやかに保つことまで。生える話とは分けて整理します。"
+  },
+  {
+    title: "洗いすぎは頭皮に悪い？",
+    href: "/blog/ikumo-scalp-washing-dry",
+    excerpt: "シャンプーの回数、お湯の温度、ドライヤー。乾燥しやすい頭皮のための洗い方の考え方を整理します。"
+  },
+  {
+    title: "育毛剤の正しい付け方・量は？",
+    href: "/blog/ikumo-how-to-apply",
+    excerpt: "育毛剤の量や付け方は、製品の添付文書どおりが基本です。自己流になりやすいポイントを整理します。"
+  },
+  {
+    title: "カラーやパーマと育毛剤、順番は？",
+    href: "/blog/ikumo-color-perm-order",
+    excerpt: "カラー・パーマと育毛剤の併用で考えるべき順番と間隔。頭皮の状態を優先する考え方を整理します。"
+  },
+  {
+    title: "女性の育毛剤と男性用は違うの？",
+    href: "/blog/ikumo-women-men-products",
+    excerpt: "女性用と男性用は、区分も想定も違います。家族のものを借りない方がいい理由を、ガイドラインをもとに整理します。"
+  },
+  {
+    title: "円形脱毛症に育毛剤は効く？",
+    href: "/blog/ikumo-alopecia-areata-first",
+    excerpt: "円形脱毛症は、まず皮膚科へ。市販の育毛剤が治療の代わりにならない理由を、専用ガイドラインをもとに整理します。"
+  },
+  {
+    title: "お酒やタバコは髪に関係する？",
+    href: "/blog/ikumo-alcohol-smoking",
+    excerpt: "タバコは薄毛との関連を報告した研究があります。お酒は直接の根拠が弱いのが現状。言われていることと根拠を分けて整理します。"
   }
 ];
 

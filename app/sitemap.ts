@@ -36,7 +36,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/ikumo-myth-cut-thicker", priority: 0.7 },
     { path: "/blog/ikumo-myth-hat", priority: 0.7 },
     { path: "/blog/ikumo-myth-gray-hair-pluck", priority: 0.7 },
-    { path: "/blog/ikumo-myth-daily-shampoo", priority: 0.7 }
+    { path: "/blog/ikumo-myth-daily-shampoo", priority: 0.7 },
+    { path: "/blog/ikumo-scalp-dry", priority: 0.7 },
+    { path: "/blog/ikumo-dandruff-types", priority: 0.7 },
+    { path: "/blog/ikumo-scalp-dry-winter", priority: 0.7 },
+    { path: "/blog/ikumo-myth-scalp-lotion", priority: 0.7 },
+    { path: "/blog/ikumo-scalp-washing-dry", priority: 0.7 },
+    { path: "/blog/ikumo-how-to-apply", priority: 0.7 },
+    { path: "/blog/ikumo-color-perm-order", priority: 0.7 },
+    { path: "/blog/ikumo-women-men-products", priority: 0.7 },
+    { path: "/blog/ikumo-alopecia-areata-first", priority: 0.7 },
+    { path: "/blog/ikumo-alcohol-smoking", priority: 0.7 }
   ];
 
   return paths.map((item) => ({
