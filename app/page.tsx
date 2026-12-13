@@ -403,10 +403,7 @@ export default function Home() {
 
       {/* 8. オーナー紹介 */}
       <section className="section-pad bg-white/65">
-        <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[0.9fr_1.1fr] md:items-center">
-          <div className="overflow-hidden rounded-[1.75rem] border border-almond bg-white shadow-soft">
-            <img src="/staff-placeholder.svg" alt="大阪の増毛エクステサロンsmilyのオーナー紹介" loading="lazy" className="block aspect-[4/3] w-full object-cover" />
-          </div>
+        <div className="mx-auto max-w-3xl">
           <div>
             <SectionHeading eyebrow="Owner" title="オーナー紹介・サロンの考え方" />
             <div className="space-y-4 text-base leading-8 text-cocoa">
