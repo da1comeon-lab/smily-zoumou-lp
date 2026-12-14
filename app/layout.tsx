@@ -20,9 +20,9 @@ const notoSerif = Noto_Serif_JP({
   display: "swap"
 });
 
-const siteTitle = "大阪・関目高殿の増毛エクステ｜分け目・つむじのボリューム相談｜smily";
+const siteTitle = "増毛エクステ 大阪｜分け目・つむじのボリューム相談は関目高殿のsmily";
 const siteDescription =
-  "大阪市旭区、関目高殿駅徒歩1分の増毛エクステ専門サロンsmily。分け目・つむじ・前髪に今ある髪を活かす増毛エクステ。初回400本8,000円、800本13,000円。高額な契約・回数券なしの完全都度払い、完全個室・マンツーマン施術。";
+  "大阪で増毛をお探しの方へ。大阪市旭区・関目高殿駅徒歩1分の増毛エクステ専門サロンsmily。分け目・つむじ・前髪に、今ある髪を活かす増毛エクステ。初回400本8,000円、800本13,000円。高額な契約・回数券なしの完全都度払い、完全個室・マンツーマン施術。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

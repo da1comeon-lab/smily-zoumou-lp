@@ -2443,6 +2443,50 @@ export async function generateMetadata({ params }: BlogPostProps): Promise<Metad
   };
 }
 
+// 記事内容に即した文脈リンク（対象記事のみ・一律貼り付けはしない）
+const contextLinks: Record<string, { href: string; label: string; note: string }> = {
+  "about-zoumou-extension": {
+    href: "/price",
+    label: "料金ページで、本数ごとの料金と所要時間を見る",
+    note: "400本・800本など、本数ごとの初回料金と施術時間の目安はこちらです。"
+  },
+  repair: {
+    href: "/norikae",
+    label: "他店からの乗り換え・他店分のリペア相談について",
+    note: "他店で付けたエクステのリペア可否や、乗り換えの進め方をまとめています。"
+  },
+  "price-and-annual-cost": {
+    href: "/price",
+    label: "最新の料金表（装着・リペア）を見る",
+    note: "現在の装着料金とリペア料金は、料金ページが最新です。"
+  },
+  "merits-demerits": {
+    href: "/cases",
+    label: "部位ごとの施術事例を見る",
+    note: "前髪・分け目・つむじの部位別に、仕上がりのイメージをご覧いただけます。"
+  },
+  "ikumo-cost-thinking": {
+    href: "/price",
+    label: "smilyの料金表を見る",
+    note: "当店は完全都度払いです。装着とリペアの料金目安はこちらです。"
+  },
+  wakeme: {
+    href: "/blog/symptom/wakeme",
+    label: "分け目のお悩みガイド（症状別まとめ）",
+    note: "分け目について、考えられること・根拠のある選択肢・受診の目安をまとめています。"
+  },
+  "ikumo-wakeme-while-care": {
+    href: "/blog/symptom/wakeme",
+    label: "分け目のお悩みガイド（症状別まとめ）",
+    note: "育毛と並行して見た目を整える方法も含め、症状別に整理しています。"
+  },
+  "ikumo-salon-or-clinic": {
+    href: "/",
+    label: "治療ではなく、見た目を整える増毛エクステという選択肢",
+    note: "相談先に迷ったときの選択肢の一つとして、当店の増毛エクステをご紹介しています。"
+  }
+};
+
 export default async function BlogPost({ params }: BlogPostProps) {
   const { slug } = await params;
   const post = posts[slug as Slug];
@@ -2508,15 +2552,27 @@ export default async function BlogPost({ params }: BlogPostProps) {
         <p className="mt-5 text-base leading-8 text-cocoa">{post.intro}</p>
 
         <div className="mt-8 space-y-8">
-          {post.sections.map((section) => (
-            <section key={section.heading}>
-              <h2 className="text-xl font-bold leading-8 text-walnut">{section.heading}</h2>
-              <div className="mt-3 space-y-4 text-sm leading-8 text-cocoa md:text-base">
-                {section.body.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
-                ))}
-              </div>
-            </section>
+          {post.sections.map((section, index) => (
+            <div key={section.heading} className="space-y-8">
+              <section>
+                <h2 className="text-xl font-bold leading-8 text-walnut">{section.heading}</h2>
+                <div className="mt-3 space-y-4 text-sm leading-8 text-cocoa md:text-base">
+                  {section.body.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
+                  ))}
+                </div>
+              </section>
+              {index === 0 && contextLinks[slug] ? (
+                <aside className="rounded-2xl border border-almond bg-cream p-5">
+                  <p className="text-sm leading-7 text-cocoa">{contextLinks[slug].note}</p>
+                  <p className="mt-2 text-sm font-bold text-sage">
+                    <a href={contextLinks[slug].href} className="underline underline-offset-4">
+                      {contextLinks[slug].label}
+                    </a>
+                  </p>
+                </aside>
+              ) : null}
+            </div>
           ))}
         </div>
 

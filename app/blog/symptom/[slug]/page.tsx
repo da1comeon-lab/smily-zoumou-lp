@@ -8,6 +8,17 @@ type SymptomProps = {
   params: Promise<{ slug: string }>;
 };
 
+// 症状に即したサービスページへの文脈リンク（円形ハブは受診案内主体のため置かない）
+const serviceLinks: Record<string, { href: string; label: string }> = {
+  wakeme: { href: "/price", label: "分け目800本の料金と本数の目安を見る" },
+  tsumuji: { href: "/price", label: "つむじ800〜1,200本の料金目安を見る" },
+  maegami: { href: "/price", label: "前髪400〜800本の料金目安を見る" },
+  overall: { href: "/cases", label: "全体のボリューム感を整えた施術事例を見る" },
+  nukege: { href: "/", label: "見た目を整える選択肢としての増毛エクステ（トップページ）" },
+  scalp: { href: "/", label: "見た目を整える増毛エクステという方法（トップページ）" },
+  shiraga: { href: "/price", label: "ボリュームを整える場合の料金目安を見る" }
+};
+
 export function generateStaticParams() {
   return symptomHubs.map((hub) => ({ slug: hub.slug }));
 }
@@ -137,6 +148,13 @@ export default async function SymptomHubPage({ params }: SymptomProps) {
           <p className="mt-2 text-sm leading-7 text-cocoa">
             関目高殿駅徒歩1分の増毛エクステサロンsmilyで、気になる部分を相談しながら本数を決められます。
           </p>
+          {serviceLinks[slug] ? (
+            <p className="mt-3 text-sm font-bold text-sage">
+              <a href={serviceLinks[slug].href} className="underline underline-offset-4">
+                {serviceLinks[slug].label}
+              </a>
+            </p>
+          ) : null}
           <a href={lineUrl} data-cta="line" data-cta-location="symptom-hub" className="mt-5 flex min-h-14 items-center justify-center rounded-full bg-line px-6 text-base font-bold text-white shadow-card transition hover:opacity-90">
             LINEで無料相談
           </a>

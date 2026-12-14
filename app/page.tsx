@@ -54,6 +54,11 @@ const localBusinessJsonLd = {
       closes: "20:00"
     }
   ],
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 34.715877,
+    longitude: 135.546158
+  },
   priceRange: "¥4,000-¥28,000",
   paymentAccepted:
     "Visa, Mastercard, JCB, American Express, Diners Club, Discover, 交通系電子マネー, iD, QUICPay, PayPay, 現金",
@@ -117,7 +122,7 @@ export default function Home() {
               今ある髪を活かす増毛エクステ。
             </p>
             <p className="mt-4 max-w-xl text-base leading-8 text-cocoa">
-              高額な契約や回数券は必要ありません。無理なく続けられる料金で、自然なボリュームアップを。完全個室で、カウンセリングから施術までマンツーマンで対応します。
+              大阪市旭区の当サロンでは、高額な契約や回数券は必要ありません。無理なく続けられる料金で、自然なボリュームアップを。完全個室で、カウンセリングから施術までマンツーマンで対応します。
             </p>
             <div className="mt-6 flex max-w-xl flex-wrap gap-3">
               <div className="rounded-2xl border border-almond bg-white px-5 py-3">
