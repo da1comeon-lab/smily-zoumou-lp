@@ -560,6 +560,36 @@ export const blogLinks = [
     title: "女性の薄毛は男性のAGAと何が違う？",
     href: "/blog/ikumo-female-pattern-basics",
     excerpt: "女性の薄毛（女性型脱毛症）は、男性のAGAとは進み方も対応も違います。ガイドラインの整理をもとに、違いをまとめます。"
+  },
+  {
+    title: "40代女性の薄毛、気になり始めたら",
+    href: "/blog/ikumo-40s-thinning-hair",
+    excerpt: "女性が薄毛を気になりだすのは平均41歳前後とも言われます。記録の取り方、背景の確認、対応の順番を整理します。"
+  },
+  {
+    title: "50代女性の薄毛、閉経前後で選べること",
+    href: "/blog/ikumo-50s-thinning-hair",
+    excerpt: "閉経前後で進みやすい時期。ガイドラインに基づく選択肢と、無理なく続けるための考え方をまとめます。"
+  },
+  {
+    title: "60代女性の薄毛、無理なく付き合う選択肢",
+    href: "/blog/ikumo-60s-thinning-hair",
+    excerpt: "白髪染めとの両立、ウィッグ以外の選択肢、施術への抵抗感への答えまで、この年代の現実に合わせて整理します。"
+  },
+  {
+    title: "薄毛が目立ちにくい髪型と分け目の工夫",
+    href: "/blog/ikumo-cover-hairstyles",
+    excerpt: "ジグザグ分け、根元の乾かし方、レイヤーとひし形シルエット。部位別に、今日からできる髪型の工夫をまとめます。"
+  },
+  {
+    title: "薄毛のことを、サロンで相談できないのはなぜ？",
+    href: "/blog/ikumo-salon-consult-shy",
+    excerpt: "「言い出すのが恥ずかしい」「売られそう」。調査にある相談できない理由と、相談しやすい場所の選び方を整理します。"
+  },
+  {
+    title: "ウィッグと増毛エクステ、どう違う？",
+    href: "/blog/ikumo-wig-or-extension",
+    excerpt: "付け外し・持続・手間・向いている範囲。見た目を整える方法を同じ軸で比べ、生活から逆算する選び方をまとめます。"
   }
 ];
 
@@ -784,6 +814,17 @@ export const amazonProductsBySlug: Record<string, AmazonProduct[]> = {
       asin: "B002TEZ8U2"
     }
   ],
+  "ikumo-50s-thinning-hair": [
+    {
+      name: "チャップアップ 育毛ローション 120mL",
+      maker: "株式会社ソーシャルテック",
+      category: "医薬部外品（販売名：薬用チャップアップ-04）",
+      efficacy: "育毛、薄毛、かゆみ、脱毛の予防、ふけ、病後・産後の脱毛、養毛、毛生促進、発毛促進",
+      price: "¥8,690（税込・単品）",
+      priceDate: "2026-12-13",
+      asin: "B09RSZ2FTC"
+    }
+  ],
   "ikumo-menopause-hair": [
     {
       name: "チャップアップ 育毛ローション 120mL",
@@ -943,7 +984,7 @@ export const symptomHubs: SymptomHub[] = [
       "増毛エクステは治療ではなく、自毛に人工毛を結んで見た目を整える美容メニューです。分け目の目安は800本です。",
     visit:
       "急に分け目が広がった、抜け毛が急に増えた、かゆみ・赤みがある場合は、まず皮膚科等の専門機関へご相談ください。",
-    articleSlugs: ["wakeme", "ikumo-wakeme-while-care", "ikumo-thin-look-arrange", "ikumo-wakeme-why-widen"]
+    articleSlugs: ["wakeme", "ikumo-wakeme-while-care", "ikumo-thin-look-arrange", "ikumo-wakeme-why-widen", "ikumo-cover-hairstyles"]
   },
   {
     slug: "tsumuji",
@@ -959,7 +1000,7 @@ export const symptomHubs: SymptomHub[] = [
       "まず写真で記録して変化を見ること。状態が気になる場合は皮膚科で確認を。見た目は増毛エクステで整える選択肢もあります。",
     salon: "つむじの目安は800〜1,200本です。治療ではなく見た目を整える美容メニューです。",
     visit: "短期間で明らかに広がった、円形に抜けた部分がある場合は皮膚科へご相談ください。",
-    articleSlugs: ["tsumuji", "ikumo-tsumuji-first-step", "ikumo-thin-look-arrange", "ikumo-tsumuji-whorl-or-thin"]
+    articleSlugs: ["tsumuji", "ikumo-tsumuji-first-step", "ikumo-thin-look-arrange", "ikumo-tsumuji-whorl-or-thin", "ikumo-cover-hairstyles"]
   },
   {
     slug: "maegami",
@@ -990,7 +1031,7 @@ export const symptomHubs: SymptomHub[] = [
       "写真で記録して変化を比べること。気になる場合は皮膚科で相談を。毎朝の整え方と、増毛エクステで整える方法を比べて選ぶこともできます。",
     salon: "気になる部分を中心に本数を相談できます。治療ではなく見た目を整える美容メニューです。",
     visit: "数か月で明らかに変わった、抜け毛が急に増えた場合は皮膚科へご相談ください。",
-    articleSlugs: ["ikumo-thin-look-arrange", "ikumo-myth-cut-thicker", "ikumo-women-men-products", "ikumo-postpartum-hair-loss", "ikumo-overall-thinner", "ikumo-menopause-hair", "ikumo-female-pattern-basics"]
+    articleSlugs: ["ikumo-thin-look-arrange", "ikumo-myth-cut-thicker", "ikumo-women-men-products", "ikumo-postpartum-hair-loss", "ikumo-overall-thinner", "ikumo-menopause-hair", "ikumo-female-pattern-basics", "ikumo-40s-thinning-hair", "ikumo-50s-thinning-hair", "ikumo-60s-thinning-hair", "ikumo-wig-or-extension", "ikumo-salon-consult-shy"]
   },
   {
     slug: "nukege",
