@@ -26,6 +26,12 @@ export function SiteHeader() {
           <a href="/blog/symptom" className="hidden whitespace-nowrap transition hover:text-walnut sm:inline" data-nav="hair-guide">
             髪のお悩みガイド
           </a>
+          <a href="/school" className="hidden whitespace-nowrap transition hover:text-walnut lg:inline" data-nav="school">
+            スクール
+          </a>
+          <a href="/recruit" className="hidden whitespace-nowrap transition hover:text-walnut lg:inline" data-nav="recruit">
+            求人
+          </a>
           <a
             href={bookingUrl}
             data-cta="booking"
@@ -38,7 +44,7 @@ export function SiteHeader() {
       </div>
       {/* モバイル用サブナビ（1行目に収まらない事例・料金・乗り換えを2段目に横並びで表示） */}
       <nav className="border-t border-almond/50 sm:hidden" aria-label="主要メニュー（モバイル）">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-1.5 text-[13px] font-bold text-cocoa">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-1.5 text-[13px] font-bold text-cocoa">
           <a href="/cases" className="inline-flex min-h-9 items-center whitespace-nowrap transition hover:text-walnut">
             施術事例
           </a>
@@ -47,6 +53,12 @@ export function SiteHeader() {
           </a>
           <a href="/norikae" className="inline-flex min-h-9 items-center whitespace-nowrap transition hover:text-walnut">
             乗り換え
+          </a>
+          <a href="/school" className="inline-flex min-h-9 items-center whitespace-nowrap transition hover:text-walnut">
+            スクール
+          </a>
+          <a href="/recruit" className="inline-flex min-h-9 items-center whitespace-nowrap transition hover:text-walnut">
+            求人
           </a>
           <a href="/blog/symptom" className="inline-flex min-h-9 items-center whitespace-nowrap text-sage underline decoration-sage/50 underline-offset-4 transition hover:text-walnut" data-nav="hair-guide-mobile">
             髪のお悩みガイド

@@ -590,6 +590,31 @@ export const blogLinks = [
     title: "ウィッグと増毛エクステ、どう違う？",
     href: "/blog/ikumo-wig-or-extension",
     excerpt: "付け外し・持続・手間・向いている範囲。見た目を整える方法を同じ軸で比べ、生活から逆算する選び方をまとめます。"
+  },
+  {
+    title: "女性ホルモンを増やせば、髪は増える？",
+    href: "/blog/ikumo-female-hormone-myth",
+    excerpt: "ホルモンの変化が髪に影響するのは本当。でも「増やせば増える」にはならない理由を、根拠をもとに整理します。"
+  },
+  {
+    title: "女性の薄毛、何科に行けばいいの？",
+    href: "/blog/ikumo-which-department",
+    excerpt: "迷ったらまず皮膚科。そのうえで婦人科・内科が関わるケースを、症状から整理します。"
+  },
+  {
+    title: "「貧血じゃないのに抜け毛が多い」隠れ鉄不足の話",
+    href: "/blog/ikumo-iron-ferritin",
+    excerpt: "ヘモグロビンが正常でも、貯蔵鉄フェリチンが下がっていることがあります。抜け毛との関係と確認方法を整理します。"
+  },
+  {
+    title: "ダイエットを始めてから抜け毛が増えた",
+    href: "/blog/ikumo-diet-hair-loss",
+    excerpt: "2〜3か月遅れて現れる休止期脱毛の仕組みと、戻るのかどうか、守りたい最低ラインを整理します。"
+  },
+  {
+    title: "母が薄いと、私も薄くなる？薄毛と遺伝",
+    href: "/blog/ikumo-heredity-mother",
+    excerpt: "女性の薄毛と遺伝の関係。遺伝は体質の受け継ぎであって、運命の確定ではないことを、分かっている範囲で整理します。"
   }
 ];
 
