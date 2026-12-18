@@ -126,10 +126,45 @@ export default function RecruitPage() {
           <p className="mt-3 text-xs leading-6 text-cocoa/75">
             ※推定時給は目安です。実際の報酬は、施術する本数や売上によって変動します。条件の詳細は面談時にご説明します。
           </p>
+          <p className="mt-3 text-xs leading-6 text-cocoa/75">
+            ※推定時給2,500円の根拠：2026年11月の店主の実績（SALON BOARD集計）をもとに、売上70万円のモデルで業務委託50%として換算すると、施術時間だけを分母にした場合は時給約3,000円、予約のない時間を含む拘束時間ベースでは約2,300円でした。推定時給2,500円は、その間を取った控えめな目安として提示しています。
+          </p>
         </div>
       </section>
 
       <section className="section-pad bg-cream/70">
+        <SectionHeading
+          eyebrow="Who"
+          title="こんな方に向いています"
+          lead="店主の休みの日をカバーする働き方が中心です。"
+        />
+        <div className="mx-auto grid max-w-5xl gap-4 md:grid-cols-3">
+          {[
+            {
+              title: "店主の休みの日をカバーしたい方",
+              body: "当店は、店主1人で施術を行う日が中心です。店主が休みの日に、入っている予約分を担当していただける方を探しています。"
+            },
+            {
+              title: "予約のある時間だけ働きたい方",
+              body: "完全予約制・1席のサロンです。予約が入っている時間に合わせてサロンで施術し、予約のない時間に拘束されることのない働き方です。"
+            },
+            {
+              title: "サロンの近くにお住まいの方",
+              body: "近隣にお住まいなら、予約と予約の合間に帰宅して、家事や休憩をすることもできます。家庭の合間に、パート感覚で働きたい方に向いています。"
+            }
+          ].map((item) => (
+            <div key={item.title} className="rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft">
+              <h3 className="text-base font-bold text-walnut">{item.title}</h3>
+              <p className="mt-3 text-sm leading-7 text-cocoa">{item.body}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mx-auto mt-6 max-w-4xl text-sm leading-7 text-cocoa">
+          週2〜3日から相談できます。勤務日や時間の組み方は、ご都合に合わせてLINEでご相談ください。
+        </p>
+      </section>
+
+      <section className="section-pad bg-white/70">
         <SectionHeading
           eyebrow="Training"
           title="研修（スクール）について"
@@ -150,7 +185,7 @@ export default function RecruitPage() {
         </div>
       </section>
 
-      <section className="section-pad bg-white/70">
+      <section className="section-pad bg-cream/70">
         <SectionHeading eyebrow="Salon" title="勤務地・サロンについて" />
         <div className="mx-auto max-w-4xl overflow-x-auto rounded-[1.75rem] border border-almond bg-white shadow-soft">
           <table className="w-full min-w-[560px] text-left text-sm">
@@ -171,7 +206,7 @@ export default function RecruitPage() {
         </p>
       </section>
 
-      <section className="section-pad bg-cream/70">
+      <section className="section-pad bg-white/70">
         <div className="mx-auto max-w-4xl text-center">
           <h2 className="text-2xl font-semibold leading-snug text-walnut md:text-3xl">まずはLINEでご相談ください</h2>
           <p className="mt-4 text-sm leading-8 text-cocoa md:text-base">

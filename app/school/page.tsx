@@ -37,6 +37,47 @@ const breadcrumbJsonLd = {
   ]
 };
 
+const faqItems = [
+  {
+    question: "美容師免許は必要ですか？",
+    answer:
+      "増毛エクステの装着のみを行う場合は、美容師免許は不要です。なお、カットなど美容師の業務にあたる施術を行う場合は別途ご確認ください。"
+  },
+  {
+    question: "未経験でも受講できますか？",
+    answer:
+      "はい。講習で結び方2種類の基礎から学び、その後の自主練習とフォローアップで正確さと仕上がりをチェックしながら進める流れです。未経験の方も、この流れに沿って進められます。"
+  },
+  {
+    question: "場所はどこですか？",
+    answer: "講習は、大阪市旭区高殿の当サロンで行います。"
+  },
+  {
+    question: "日程・期間はどうなっていますか？",
+    answer:
+      "進め方は、講習 → 自主練習1週間 → フォローアップ約1時間、という流れです。日程は個別に調整しますので、希望時期をLINEでご相談ください。"
+  },
+  {
+    question: "仕事や既存サロンの営業をしながらでも受講できますか？",
+    answer:
+      "はい。講習のあとはご自身のペースで自主練習を進める短期・低負担の進め方なので、仕事や既存サロンの営業と両立しやすい内容です。"
+  },
+  {
+    question: "受講料はいくらですか？",
+    answer: "受講料はLINEでご案内します。まずはLINEでお問い合わせください。"
+  }
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer }
+  }))
+};
+
 const techCurriculum = [
   {
     title: "2種類の結び方の習得",
@@ -136,6 +177,10 @@ export default function SchoolPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       <section className="relative overflow-hidden px-4 pb-16 pt-5 md:px-6 md:pb-24">
@@ -252,6 +297,46 @@ export default function SchoolPage() {
           ※当店（1席サロン）の実例をもとにした目安です。売上や経費は、地域・価格設定・集客状況によって変わります。経営編では、この内訳の作り方と考え方を扱います。
         </p>
         <div className="mx-auto mt-10 max-w-4xl overflow-x-auto rounded-[1.75rem] border border-almond bg-white shadow-soft">
+          <table className="w-full min-w-[480px] text-left text-sm">
+            <thead>
+              <tr className="border-b border-almond bg-cream text-walnut">
+                <th className="px-5 py-4 font-bold" colSpan={2}>2026年11月の実績（店主・SALON BOARD集計）</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["出勤日数", "18日（フル15日＋短縮3日）"],
+                ["予約件数（有効分のみ）", "57件"],
+                ["施術時間", "115.5時間"],
+                ["拘束時間（受付枠ベース）", "151.5時間"]
+              ].map(([label, value]) => (
+                <tr key={label} className="border-b border-almond/60 last:border-b-0">
+                  <th className="px-5 py-4 font-bold text-walnut">{label}</th>
+                  <td className="px-5 py-4 text-right text-cocoa">{value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mx-auto mt-4 max-w-4xl text-sm leading-7 text-cocoa">
+          拘束時間のうち施術が占める割合は約76%でした。この実績に、上の収支モデルの月売上70万円を当てはめて計算すると、客単価は約12,300円、施術1時間あたりの売上は約6,060円になります。
+        </p>
+        <p className="mx-auto mt-4 max-w-4xl text-sm leading-7 text-cocoa">
+          予約57件を出勤18日で割ると、1日あたり約3件です。件数自体は多くありませんが、客単価（平均約12,000円）があるため、月売上70万円のモデルが成り立っています。客入り（件数）が少なくても、客単価で成り立つビジネスというのが、このメニューの実績ベースの特徴です。
+        </p>
+        <p className="mx-auto mt-2 max-w-4xl text-xs leading-6 text-cocoa/75">
+          ※実績は、2026年11月の店主の予約・スケジュールをSALON BOARDで集計したものです。拘束時間は受付枠ベースで、休憩は差し引いていません。売上は収支モデルの70万円を使った換算で、実績そのものではありません。
+        </p>
+        <div className="mx-auto mt-8 max-w-4xl rounded-[1.75rem] border border-almond bg-cream p-6 md:p-8">
+          <h3 className="text-lg font-bold text-walnut">机上の理論値（実績の比率で計算した目安）</h3>
+          <p className="mt-3 text-sm leading-8 text-cocoa md:text-base">
+            11月の実績の比率（施術比率 約76%、施術1時間あたりの売上 約6,060円）を、月22日勤務・1日10時間拘束（月220時間）という前提に当てはめると、施術時間は約168時間、月売上は約102万円、経費約20万円を引いた差し引きは約82万円という計算になります。実績ベースのモデル（月売上70万円・差し引き約53万円）と比べるための、計算上の目安としてご覧ください。
+          </p>
+          <p className="mt-3 text-xs leading-6 text-cocoa/75">
+            ※あくまで机上の理論値です。前提（施術比率・時間あたりの売上・稼働日数）が変われば結果も変わります。収入をお約束するものではありません。
+          </p>
+        </div>
+        <div className="mx-auto mt-10 max-w-4xl overflow-x-auto rounded-[1.75rem] border border-almond bg-white shadow-soft">
           <table className="w-full min-w-[560px] text-left text-sm">
             <thead>
               <tr className="border-b border-almond bg-cream text-walnut">
@@ -282,6 +367,15 @@ export default function SchoolPage() {
         <p className="mx-auto mt-2 max-w-4xl text-xs leading-6 text-cocoa/75">
           ※2026年12月に、大阪の増毛エクステ取扱サロンの公式サイト等で公開されている通常料金（税込）を調べた平均です。初回限定価格・回数券価格は除いて算出しています。当店の料金は初回価格です。店舗数は本数ごとに異なります（400本・800本は4店、1,200本は2店、2,000本は3店）。
         </p>
+        <div className="mx-auto mt-10 max-w-4xl rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft md:p-8">
+          <h3 className="text-lg font-bold text-walnut">初期費用の目安</h3>
+          <p className="mt-3 text-sm leading-8 text-cocoa md:text-base">
+            設備は最低限、鏡・リクライニングチェア・スツール（キャスター付き）の3点があれば立ち上げられます。既存サロンの場合は、今ある施術スペースにこの3点を加える形で始められます。
+          </p>
+          <p className="mt-3 text-sm leading-8 text-cocoa md:text-base">
+            エクステの初期在庫は、カラー6色（2・4・6・8・12・33）×2タイプ（4本タイプ・6本タイプ）×各5,000本が目安です。仕入れは1,000本あたり1,800円のため、1種9,000円×12種で、合計108,000円になります。
+          </p>
+        </div>
       </section>
 
       <section className="section-pad bg-white/70">
@@ -352,6 +446,9 @@ export default function SchoolPage() {
           ))}
         </div>
         <p className="mx-auto mt-6 max-w-4xl text-sm leading-7 text-cocoa">
+          独立や自店への導入を目指す方はこのスクールが対象です。当店で働きたい方は、求人ページをご覧ください。
+        </p>
+        <p className="mx-auto mt-3 max-w-4xl text-sm leading-7 text-cocoa">
           当店で働く場合は、スクールを無料で受講できる求人もご用意しています。
           <a href="/recruit" className="font-bold text-sage underline underline-offset-4">
             求人ページはこちら
@@ -360,6 +457,18 @@ export default function SchoolPage() {
       </section>
 
       <section className="section-pad bg-cream/70">
+        <SectionHeading eyebrow="FAQ" title="よくある質問" />
+        <div className="mx-auto max-w-4xl space-y-4">
+          {faqItems.map((item) => (
+            <div key={item.question} className="rounded-[1.75rem] border border-almond bg-white p-6 shadow-soft">
+              <h3 className="text-base font-bold text-walnut">{item.question}</h3>
+              <p className="mt-3 text-sm leading-7 text-cocoa">{item.answer}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="section-pad bg-white/70">
         <div className="mx-auto max-w-4xl text-center">
           <h2 className="text-2xl font-semibold leading-snug text-walnut md:text-3xl">カリキュラム・受講料はLINEでお問い合わせください</h2>
           <p className="mt-4 text-sm leading-8 text-cocoa md:text-base">
